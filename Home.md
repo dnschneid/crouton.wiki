@@ -12,13 +12,13 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
  * [[Security]]: A bit about crouton security and why you should enable encryption.
  * [[Keyboard]]: How to install Chromebook keyboard layout, add custom key bindings, etc.
  * [[Languages]]: How to change your language
- * [udev](https://github.com/dnschneid/crouton/wiki/udev%3A-manage-inserted-devices): manage inserted devices
+ * [[udev|udev: manage inserted devices]]: manage inserted devices
  * Power Management: Keep the system and/or screen from sleeping:
     * Disable the screen saver (usually xscreensaver) in Linux
     * Turn off screenblanking [using the `xset` command](http://www.linuxquestions.org/questions/linux-general-1/how-to-disable-screen-blanking-in-x-175011/).
     * Install ['Keep Awake' plugin](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb) within ChromeOS and activate when needed.
-    * Disable idle or lid close suspend with [power manager overrides](https://github.com/dnschneid/crouton/wiki/Power-manager-overrides)
- * [Autostart Chroot](https://github.com/dnschneid/crouton/wiki/Autostart-crouton-chroot-at-ChromeOS-startup): Start a crouton chroot automatically when ChromeOS starts.
+    * Disable idle or lid close suspend with [[power manager overrides|Power manager overrides]]
+ * [[Autostart Chroot|Autostart crouton chroot at ChromeOS startup]]: Start a crouton chroot automatically when ChromeOS starts.
  * [[Audio]]: Some notes about audio in crouton, and how it (literally) plays with Chromium OS.
  * [[Sharing-files-and-folders]]: Edit `/etc/crouton/shares` to share things with ChromeOS.
  * [Crucial.sh](https://github.com/qrkourier/crouton-crucial/), a helpful wrapper that automates some of these tips
@@ -52,15 +52,15 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
 ## Applications
 * [[Mail]]
 * [[Printing]]
-* [[VPNC]] - connect to VPNs not supported by Chromium OS
+* [[VPNC]]: Connect to VPNs not supported by Chromium OS
 * [[Using Cisco AnyConnect VPN with openconnect]]
-* [Running servers](https://github.com/dnschneid/crouton/wiki/Running-servers-in-crouton) 
+* [[Running servers|Running servers in crouton]]
 * [[Full Blown Audio Video Workstation using KDE chroot and KXStudio]] 
-* [SME Storage Made Easy - package installation for local access](https://github.com/dnschneid/crouton/wiki/SME-Storage-Made-Easy-package-installation-for-local-access)
-* [Build kernel headers and install Virtualbox (x86)](https://github.com/dnschneid/crouton/wiki/Build-kernel-headers-and-install-Virtualbox-%28x86%29)
-* [Repack kernel to enable VT-x for Virtualbox](https://github.com/dnschneid/crouton/wiki/Repack-kernel-to-Enable-VT_x-for-Virtualbox)
-* [Screencasting on a Chromebook](https://github.com/dnschneid/crouton/wiki/Screencasting-on-a-Chromebook)
-* [Ripping CDs on a Chromebook](https://github.com/dnschneid/crouton/wiki/Ripping-CDs)
-* [Change chroot user password](https://github.com/dnschneid/crouton/wiki/Change-Chroot-User-Password)
-* [Word Salad: A target for WordPress LEMP development](https://github.com/10up/word-salad)
+* [[SME Storage Made Easy|SME Storage Made Easy package installation for local access]]: Package installation for local access
+* [[Build kernel headers and install Virtualbox (x86)]]
+* [[Repack kernel to enable VT-x for Virtualbox|Repacking a kernel]]
+* [[Screencasting on a Chromebook]]
+* [[Ripping CDs]]
+* [[Change chroot user password|Change Chroot User Password]]
+* [[Word Salad|Word Salad: Target for local WordPress development]]: A target for WordPress LEMP development
 * [[LyX with HiDPI]]
