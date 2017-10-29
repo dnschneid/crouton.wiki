@@ -2,7 +2,7 @@
 
 ----------
 #### **Step 1.** 
-You first need to make the root file system read-writable by **REMOVING** 'rootfs verification' *and* **rebooting**. <br>
+If not already done you first need to make the root file system read-writable by **REMOVING** 'rootfs verification' *and* **rebooting**. <br>  
 Check out this script '[rw-rootfs](https://gist.github.com/DennisLfromGA/6690677)' for one method of doing that. <br>
  - ~*USE THIS SCRIPT WITH CAUTION - AND AT YOUR OWN RISK,  
 IT USES 'make_dev_ssd.sh' WHICH HAS BEEN KNOWN TO CAUSE RESETS AND WIPE DATA ON SOME CHROME OS DEVICES!*~
@@ -26,7 +26,7 @@ and follow the prompts.
 [ If you prefer *not* to use `rw-rootfs`, you can run `/usr/share/vboot/bin/make_dev_ssd.sh` directly but this is recommended for *powerusers* ;) only ]
   
 #### **Step 2.** 
-Then, you have to place one or possibly two custom config scripts in the ```/etc/init``` folder. <br>
+Next, you have to place one or possibly two custom config scripts in the ```/etc/init``` folder. <br>
 The first script, '[crouton.conf](https://gist.github.com/DennisLfromGA/6443733)', is the one that will kick-off a crouton chroot without having to open a shell manually at ChromeOS startup (ta-da!). <br>
 The second script, '[mnt-crouton.conf](https://gist.github.com/DennisLfromGA/11072037)', is only needed if you are using @drinkcat's 'separate-partition branch' to mount the CROUTON partition at ```/var/crouton```.
  - To obtain the file `crouton.conf`, in a cros shell (crosh) do:
