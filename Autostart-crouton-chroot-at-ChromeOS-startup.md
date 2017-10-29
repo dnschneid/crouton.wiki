@@ -4,8 +4,8 @@
 #### **Step 1.** 
 You first need to make the root file system read-writable by **REMOVING** 'rootfs verification' *and* **rebooting**. <br>
 Check out this script '[rw-rootfs](https://gist.github.com/DennisLfromGA/6690677)' for one method of doing that. <br>
- - *USE THIS SCRIPT WITH CAUTION - AND AT YOUR OWN RISK,  
-IT USES 'make_dev_ssd.sh' WHICH HAS BEEN KNOWN TO CAUSE RESETS AND WIPE DATA ON SOME CHROME OS DEVICES!*
+ - ~*USE THIS SCRIPT WITH CAUTION - AND AT YOUR OWN RISK,  
+IT USES 'make_dev_ssd.sh' WHICH HAS BEEN KNOWN TO CAUSE RESETS AND WIPE DATA ON SOME CHROME OS DEVICES!*~
 
  - *NOTE*: 'rw-rootfs' will now **unset** (=0) 'dev_boot_signed_only' **if** it is found to be set (=1) to ensure booting an unverified rootfs.  
 This is less secure in that unsigned boot code can now run but it should eliminate the wiped data problem noted above.  
