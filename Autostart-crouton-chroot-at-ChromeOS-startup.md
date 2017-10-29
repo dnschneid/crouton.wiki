@@ -14,7 +14,7 @@ To do that, use: `sudo crossystem dev_boot_signed_only=1`
 
  - To obtain the file `rw-rootfs`, in a cros shell (crosh) do: 
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6690677/raw/7b6c0fa49e9840f5bc090b94f42537494eacc2bb/rw-rootfs" -o ~/Downloads/rw-rootfs
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6690677/raw/817787b7a6d2ca5d8993b8d4c2311cfc2ae86ae4/rw-rootfs" -o ~/Downloads/rw-rootfs
 ```
  - Then, to run it, in a cros shell (crosh) do:  
 ```
@@ -31,11 +31,11 @@ The first script, '[crouton.conf](https://gist.github.com/DennisLfromGA/6443733)
 The second script, '[mnt-crouton.conf](https://gist.github.com/DennisLfromGA/11072037)', is only needed if you are using @drinkcat's 'separate-partition branch' to mount the CROUTON partition at ```/var/crouton```.
  - To obtain the file `crouton.conf`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6443733/raw/c24908947576ad0687ac5006427fc48a51bc774c/crouton.conf" -o ~/Downloads/crouton.conf
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6443733/raw/9d07763da70d219643a81240b47d7011c84460e2/crouton.conf" -o ~/Downloads/crouton.conf
 ```
  - To obtain the file `mnt-crouton.conf`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/11072037/raw/5ff83c98ed8c5aed6fb1a62f019d2f970577d78b/mnt-crouton.conf" -o ~/Downloads/mnt-crouton.conf
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/11072037/raw/f001a0a61a3ee9218732ac4e81e53ec5c58541aa/mnt-crouton.conf" -o ~/Downloads/mnt-crouton.conf
 ```
  - To place `crouton.conf` in `/etc/init/`, in a cros shell (crosh) do:
 ```
@@ -50,7 +50,7 @@ Next, you can place a file named '[crouton.init](https://gist.github.com/DennisL
 If, for some reason, you choose *not* to use the external control file '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)', then you may need to edit the CHROOT, START_DE, and possibly other variables in `/etc/init/crouton.conf` but this method is for *powerusers* only ;) and is *not* recommended.
  - You can roll your own or, for one with lots of examples, you can obtain the file `crouton.init`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/aa1c92ebe77c3df4ca84/raw/5ab9589d7a8ed288296f5ac54cfa37b24f2c639b/crouton.init" -o ~/Downloads/crouton.init
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/aa1c92ebe77c3df4ca84/raw/86676d099f57a74525e92bd2785726f0aab92e1f/crouton.init" -o ~/Downloads/crouton.init
 ```
  - This file can stay in `~/Downloads` when using the default *starting point*.
  - You *can* place it in `/usr/local/`, for starting before logging in for example, in a cros shell (crosh) do:
@@ -97,7 +97,7 @@ There are now six parameters that are set by default ( in 'crouton.conf' ) but c
 These parameters are:
 ```
  1) DELAY=10  
- 2) CHROOT=precise  
+ 2) CHROOT=xenial  
  3) START_DE=startxfce4 
  4) CHROOT_APP=none
  5) XMETHOD=default  
@@ -108,7 +108,7 @@ The '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)'
 The parameters are:
 ```
  1) DELAY - in seconds, default is '30'
- 2) CHROOT - installed chroot name, default is 'trusty'
+ 2) CHROOT - installed chroot name, default is 'xenial'
  3) START_DE - crouton start* script, default is 'startlxde' 
  4) CHROOT_APP - enter desired chroot application to run, default is 'none'  
  5) XMETHOD - Override the default XMETHOD, default is 'xiwi'
