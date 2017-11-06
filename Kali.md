@@ -40,4 +40,8 @@ If you have enough space, you can install the Kali metapackage:
 
 If you are having issues, try harder, it's the hacker way.  If that doesn't work, use ubuntu.  ;)
 
-Note: If the X server fails to start while using xfce target, removing the xserver-xorg-legacy package once in the chroot may fix the issue (restart the chroot after removing the package).
+Note: If the X server fails to start while using xfce target, removing the xserver-xorg-legacy package once in the chroot may fix the issue (restart the chroot after removing the package). This fixed my issue on the X server error so I thought I'd include the command I ran based off this note:
+
+ `sudo apt-get remove xserver-xorg-legacy
+
+I restarted the chroot and xfce started up fine.
