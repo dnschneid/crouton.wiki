@@ -6,7 +6,7 @@ Kodi is a target that can be installed with `-t kodi`.
 ### Features/Notes:
 - Works best with modern Ubuntu (~16.04)
 - can play h.264 & h.265 out of the box (tested with Acer C720 peppy & Toshiba Chromebook 2 swanky)
-- smb/samba works out of the box. cannot scan, must enter port with hostname (445).
+- smb/samba works out of the box. cannot scan, must enter port with hostname (445). **([Patch #3503](https://github.com/dnschneid/crouton/pull/3503) in review to fix!)**
 - volume is separate from ChromeOS. (make sure it's turned up in chromeos)
 - DOES NOT work with kiwi/extension
 - ChromeOS power management is disabled while kodi is running, this will prevent it from dimming the monitor or suspending while using kodi.  However, this also means if kodi is running in the background, power management will be disabled as well.
@@ -20,5 +20,4 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 
 ## TODO
 - Fluff out info regarding Kodi uses
-- Detail power management tweaks (once completed)
 - Detail recommended settings
