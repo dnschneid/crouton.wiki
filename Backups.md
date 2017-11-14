@@ -18,7 +18,7 @@ In the event that you want to restore a backup to a stock chromebook (with devel
 
 ## Large Backups are Split
 
-If your chroot is over 4gb in size, it would be automatically split, as described in #3513 and in the `edit-chroot` command docs:
+If your chroot is over 4gb in size, it would be automatically split, as described in [#3513]( https://github.com/dnschneid/crouton/issues/3513#issuecomment-344150514) and in the `edit-chroot` command docs:
 
 ```
 -s SPLIT    Force a backup archive to be split into SPLIT-sized chunks.
