@@ -15,3 +15,16 @@ In the likely event that you run out of drive space on your Chromebook, you can 
 If you get an error that the -b option is not available in edit-chroot, it means you need to download the latest version of crouton and use it to update your chroot. The crouton update flag is -u. For example `sudo sh -e crouton -r raring -t xfce -u` could be used to update an existing chroot based on the Raring Release and xfce Target. The update includes a newer version of edit-chroot which support the -b and -r options.
 
 In the event that you want to restore a backup to a stock chromebook (with developer mode enabled) you can use the crouton installer with the -f option specifying the backup's tarball, e.g., `sudo sh -e crouton -r raring -t xfce -f /media/removable/SD\ Card/backup/raring-20130617-1234.tar.gz`
+
+## Large Backups are Split
+
+If your chroot is over 4gb in size, it would be automatically split, as described in #3513 and in the `edit-chroot` command docs:
+
+```
+-s SPLIT    Force a backup archive to be split into SPLIT-sized chunks.
+            SPLIT is specified in megabytes (1048576 bytes), and cannot be
+            smaller than 10.
+            FAT32 filesystems are split by default to fit within 4GB.
+```
+
+Just make sure you have all parts of the file when restoring, and use the `edit-chroot` command with the file that doesn't have `.part` in the name.
