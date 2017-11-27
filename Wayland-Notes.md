@@ -15,3 +15,9 @@ Changing the X window size doesnt seem to be possible, atleast i didnt find a wa
 ## mpv (media player) wayland backend
 $ host-wayland mpv -vo wayland  
 There is no automatic rescaling or auto-fullscreen it seems, but you can use --autofit (eg. --autofit=1280 or adjust your screen width).
+
+## Qt applications ##
+ - Install qtwayland5 (apt-get install qtwayland5) and the Qt program you intend to run
+ - host-wayland *appname* -platform wayland
+
+Tested with qterminal
