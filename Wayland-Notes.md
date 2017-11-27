@@ -21,3 +21,7 @@ There is no automatic rescaling or auto-fullscreen it seems, but you can use --a
  - host-wayland *appname* -platform wayland
 
 Tested with qterminal
+
+## weston (wayland backend) with xwayland plugin
+ - install xwayland and weston
+ - host-wayland weston --backend=wayland-backend.so -Swayland-1 --modules=xwayland.so
