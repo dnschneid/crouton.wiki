@@ -11,3 +11,7 @@ Clipboard syncing doesnt work, might if you run the crouton solution for that, n
 Keyboard layouts work out of the box, even switching them in ChromeOS gets passed all the way to X.  
 Alt key gets stuck when you Alt-Tab in/out, remember to touch Alt after getting back in or weird things might happen.  
 Changing the X window size doesnt seem to be possible, atleast i didnt find a way. You can move it to a different screen with the Search-Alt-Arrows keys but it will stay the size of the primary display.
+
+## mpv (media player) wayland backend
+$ host-wayland mpv -vo wayland  
+There is no automatic rescaling or auto-fullscreen it seems, but you can use --autofit (eg. --autofit=1280 or adjust your screen width).
