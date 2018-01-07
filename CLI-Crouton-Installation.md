@@ -4,10 +4,6 @@ As an alternative to the general method, described in the README, you can downlo
 
 `sudo mkdir /usr/local/bin`
 
-- download the crouton release:
+- download the crouton release & set the executable permissions for it:
 
-`sudo wget -O /usr/local/bin/crouton https://github.com/dnschneid/crouton/raw/master/installer/crouton`
-
-- set the executable permissions for it:
-
-`sudo chmod +x /usr/local/bin/crouton`
+`sudo wget -O /usr/local/bin/crouton https://github.com/dnschneid/crouton/raw/master/installer/crouton && sudo chmod +x /usr/local/bin/crouton`
