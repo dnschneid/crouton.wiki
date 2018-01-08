@@ -22,9 +22,13 @@ change ENVIRONMENT to what desktop environment you have and NAME OF DEVICE to th
 
 * Step 5 - Remove External Chroot
 
-```sudo rm -r '/media/removable/SD Card/chroots/DISTRO'``` 
+```sudo rm -r '/media/removable/NAME OF DRIVE/chroots/DISTRO'``` 
 
  Replace DISTRO with whatever name of instalation (precise,trusty,sana,Kali-Rolling)
 
 
 
+***
+* Tip
+
+Some external media will disappear after system suspend, prevent that by disabling power management or installing [Keep Awake](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb)
