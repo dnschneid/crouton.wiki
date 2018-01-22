@@ -1,6 +1,6 @@
 ## _... via crouton ..._
 
-**UPDATE**: This is no longer viable with every device on [freon](https://github.com/dnschneid/crouton/issues/1567#issuecomment-88235073) now ( and no host-x11) so it's dead Jim...
+**UPDATE**: This is no longer viable with every device on [freon](https://github.com/dnschneid/crouton/issues/1567#issuecomment-88235073) now ( and no `host-x11`) so it's dead Jim...
 
 ~This feature has been requested many times at Chromebook Central and probably many other places and the answer in the past has always been to create a solo session of Google 'Hangouts On Air'.~ 
 
