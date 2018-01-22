@@ -6,4 +6,8 @@ As an alternative to the general method, described in the README, you can downlo
 
 - download the crouton release & set the executable permissions for it:
 
-`sudo wget -O /usr/local/bin/crouton https://github.com/dnschneid/crouton/raw/master/installer/crouton && sudo chmod +x /usr/local/bin/crouton`
+```
+sudo curl -L -# -o /usr/local/bin/crouton \
+https://github.com/dnschneid/crouton/raw/master/installer/crouton && \
+sudo chmod +x /usr/local/bin/crouton
+```
