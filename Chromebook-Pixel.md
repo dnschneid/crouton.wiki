@@ -127,5 +127,6 @@ To support HiDPI in your application window, you need to:
 
 Start your application again with startxiwi. Notice that the setting will be reset every time you update your chroot. Backup the file and re-do it after every update...
 
+NB. On my machine, this generated an X server error with unknown option "-dpi 135x135". According to the options list, this should be an integer value but even so I couldn't get it to work. Easiest is to set the resolution and font sizes in Xcfe appearance menus, as described above, using the graphical tool to get the display resolution correct. Then any application should display fine _without_ needing to have the HiDPI option checked in the extension.  
 
 
