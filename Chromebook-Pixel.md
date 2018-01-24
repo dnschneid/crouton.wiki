@@ -156,5 +156,5 @@ And you should have the latest version:
 
 `Blender 2.79 (sub 0)`
 
-Now, get modelling and rendering!
+Now, get ~on with some work~ modelling and rendering!
 
