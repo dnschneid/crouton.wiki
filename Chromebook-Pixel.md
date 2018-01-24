@@ -129,4 +129,29 @@ Start your application again with startxiwi. Notice that the setting will be res
 
 NB. On my machine, this generated an X server error with unknown option "-dpi 135x135". According to the options list, this should be an integer value but even so I couldn't get it to work. Easiest is to set the resolution and font sizes in Xcfe appearance menus, as described above, using the graphical tool to get the display resolution correct. Then any application should display fine _without_ needing to have the HiDPI option checked in the extension.  
 
+## Installing the latest version Blender
+By default, the blender that ships with an LTS ubuntu is several versions out of date, and all the cool stuff that you so desperately need isn't there, right?  ;-)
+
+So, you first need to enable PPA to get repo with the latest blender:
+
+`sudo apt-get update && sudo apt-get install python-software-properties` 
+
+You may also need to install:
+
+`sudo apt-get install software-properties-common`
+
+Now you can add Thomas' personal repo for blender:
+
+`sudo add-apt-repository ppa:thomas-schiex/blender`
+
+Finally you need to update and install blender:
+
+`sudo apt update && sudo apt install blender`
+
+And you should have the latest version:
+
+`(xenial)xxxx@localhost:~$ blender -v`
+
+`Blender 2.79 (sub 0)`
+
 
