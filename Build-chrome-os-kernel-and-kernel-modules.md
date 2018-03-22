@@ -5,7 +5,7 @@ When you build your own kernel modules, you are also able to build the kernel, s
 In latest versions of Chrome OS, Google uses Git version as part of the kernel name (what used to be a simple `3.18.0` version is now `3.18.0-00000-xxxxxxxx`). Since kernel modules are compiled against a specific kernel version, it leaves no choice but to recompile the modules against each version of the OS's kernel every OS update.
 A wise choice would be to stay on the Stable channel, for much less frequent updates.
 
-Moreover, while this process can be done inside your chroot on the chromebook itself (tested on a percise with xfce), it would be wise to do this on a capable Linux machine since all the tools coupled with the repo can weigh a couple of GB, which will chock up an average chromebook. 
+Moreover, while this process can be done inside your chroot on the chromebook itself (tested on a precise with xfce), it would be wise to do this on a capable Linux machine since all the tools coupled with the repo can weigh a couple of GB, which will chock up an average chromebook. 
 
 
 ## Building the kernel from source
