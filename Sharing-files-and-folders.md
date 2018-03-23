@@ -51,4 +51,6 @@ The simplest workaround is:
 mount --bind / /media/removable/YOURUSBDISK/crouton
 ```
 
+Now all chroot-folders are accessible by chromeos using the USB-folder
+
 > *TODO* automation using fstab  
