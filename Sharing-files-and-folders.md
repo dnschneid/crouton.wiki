@@ -43,9 +43,9 @@ Options can be any fstab-like options to mount. If unspecified, "exec" is assume
 Most chrome-apps don't allow access to the home-folder (only USB and Downloads-folder)
 The simplest workaround is:
 
-1. buy a tiny usb stick, an run this command in your chroot:
-2. create an empty directory called 'crouton'
-3. run this command in your chroot:
+1. buy a tiny usb stick and plug it into your chromebook:
+2. create an empty directory on it, called 'crouton'
+3. then enter your crouton chroot, and run this command:
 
 ```
 mount --bind / /media/removable/YOURUSBDISK/crouton
