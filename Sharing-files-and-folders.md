@@ -35,3 +35,20 @@ Options can be any fstab-like options to mount. If unspecified, "exec" is assume
  Share a noexec path that has spaces, and a specific user home directory
 
  `"encrypted/stupid example" "~omg/Why are you even doing this?" noexec`
+
+## Expose the whole chroot to chromeos
+
+> WARNING: dont delete things unless you want to delete them.
+
+Most chrome-apps don't allow access to the home-folder (only USB and Downloads-folder)
+The simplest workaround is:
+
+1. buy a tiny usb stick, an run this command in your chroot:
+2. create an empty directory called 'crouton'
+3. run this command in your chroot:
+
+```
+mount --bind / /media/removable/YOURUSBDISK/crouton
+```
+
+> *TODO* automation using fstab  
