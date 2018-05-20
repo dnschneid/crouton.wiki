@@ -68,3 +68,7 @@ Now when you boot up your new terminal window, you will be able to navigate dire
 I've found this setup to be almost all I need for most school projects and fully capable for web development. If you're comfortable using Vim, you're ready to go. If you'd like a more traditional text editor, check out [this other page in the wiki](https://github.com/dnschneid/crouton/wiki/CLI-Development-Environment). This chroot is fully capable of running Node.js or Rails, and pointing your Chrome browser to localhost:<PORT> will work as expected.
 
 In my experience, giving myself a fully-functional Ubuntu terminal using this setup has turned my Chromebook from a cheap web browsing machine into a lightweight, capable, web and CLI development machine.
+
+## Closing
+
+When closing the Crosh Window, be sure to do it properly. Type `exit` to exit the Crouton chroot, `exit` to exit the shell, and `exit` to exit Crosh. This final exit will close the window. Closing the window via the X in the title bar may cause processes to continue running in the background that won't be accessible via `ps` in another window. Be sure to also use multiple `exit`s to close the window.
