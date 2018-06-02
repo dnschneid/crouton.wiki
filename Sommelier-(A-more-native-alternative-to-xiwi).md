@@ -3,6 +3,12 @@
 # Set up
 ### Download
 The first step in setting up sommelier is to download it. The version that works the best with crouton currently is the commit [1382ce084cc40790340d672e8b62ec47733cb860](https://chromium.googlesource.com/chromiumos/containers/sommelier/+/1382ce084cc40790340d672e8b62ec47733cb860). You can easily download it as a .tar.gz file [here](https://chromium.googlesource.com/chromiumos/containers/sommelier/+archive/1382ce084cc40790340d672e8b62ec47733cb860.tar.gz).
+Then extract it with:
+```sh
+mkdir sommelier
+mv sommelier-1382ce084cc40790340d672e8b62ec47733cb860.tar.gz sommelier
+tar -xzf sommelier-1382ce084cc40790340d672e8b62ec47733cb860.tar.gz
+```
 ### Installation
 After downloading sommelier, the first thing you should do is setup its' environment variables. These will need to be set whenever it's run, so you probably should add them to `~/.bashrc`.
 ```sh
