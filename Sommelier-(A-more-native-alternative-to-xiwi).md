@@ -7,6 +7,7 @@ Then extract it with:
 ```sh
 mkdir sommelier
 mv sommelier-1382ce084cc40790340d672e8b62ec47733cb860.tar.gz sommelier
+cd sommelier
 tar -xzf sommelier-1382ce084cc40790340d672e8b62ec47733cb860.tar.gz
 ```
 ### Installation
