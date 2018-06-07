@@ -11,7 +11,7 @@ cd sommelier
 tar -xzf sommelier-1382ce084cc40790340d672e8b62ec47733cb860.tar.gz
 ```
 ### Installation
-After downloading sommelier, the first thing you should do is setup its' environment variables. These will need to be set whenever it's run, so you probably should add them to `~/.bashrc`.
+After downloading sommelier, the first thing you should do is setup its environment variables. These will need to be set whenever it's run, so you probably should add them to `~/.bashrc`.
 ```sh
 export GDK_BACKEND=wayland 
 export CLUTTER_BACKEND=wayland
