@@ -18,6 +18,8 @@ There are two git repos [kernel](https://chromium.googlesource.com/chromiumos/th
 **NOTE:** Mostly you will need the [kernel](https://chromium.googlesource.com/chromiumos/third_party/kernel/) repo.  
 On the HP chromebook 14 I have kernel 3.8.11 so I need the chromeos-3.8 branch in the [kernel repo](https://chromium.googlesource.com/chromiumos/third_party/kernel/).
 
+Determining the appropriate branch may not be as straightforward as chromeos-[kernel version] but you should probably still start there. Take a look at [Issue 3342](https://github.com/dnschneid/crouton/issues/3342) for tips on finding the right branch. Also, [Issue 2642](https://github.com/dnschneid/crouton/issues/2642) contains a post with a [script](https://github.com/dnschneid/crouton/files/366435/git-rewind.zip) to help automate finding the right commit in the branch.
+
 First we need some tools installed in our chroot. I did this on a precise with xfce chroot, but it should also work on others.
 
 **Note:** All the shell commands on this page need to be done in the shell of your chroot if not specified otherwise.
