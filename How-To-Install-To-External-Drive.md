@@ -4,6 +4,8 @@
 
 Take a USB or SD Card and format it to ext4 (sadly chrome OS does not do this by default)
 
+[https://github.com/dnschneid/crouton/wiki/Format-external-storage](https://github.com/dnschneid/crouton/wiki/Format-external-storage)
+
 * Step 2 - Super Simple
 
 Plug USB/SD into Chromebook (durr)   
