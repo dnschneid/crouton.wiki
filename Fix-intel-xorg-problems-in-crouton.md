@@ -47,7 +47,7 @@ Be sure to enter the line above the exit 0. Here is what my own /etc/rc.local lo
     #  
     # By default this script does nothing.  
       
-    coutonpowerd &  
+    coutonpowerd -i &  
     cp /etc/crouton/xorg-intel-uxa.conf /etc/crouton/xorg-intel-sna.conf &  
       
     exit 0  
