@@ -48,6 +48,9 @@ Now edit that file
 
 change the 3-digit number at the end of the first two lines to the GID (ex: 126)
 
+Reload udev with newly created rule
+    $ udevadm control --reload
+
 Finally, add yourself to the `vboxusers` group.
 
     $ sudo adduser `whoami` vboxusers
