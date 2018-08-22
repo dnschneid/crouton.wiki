@@ -31,8 +31,8 @@ The second issue is that the group vboxusers does not exist outside the crouton,
 
 First, find the group ID of vboxusers
 
-    $ cat /etc/group | grep vboxusers
-    vboxusers:x:126:
+    $ getent group vboxusers | awk -F: '{printf "Group %s with GID=%d\n", $1, $3}'
+    Group vboxusers with GID=126
 
 The 3-digit number is the GID. Mine was 126.
 
