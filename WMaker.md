@@ -15,6 +15,7 @@ add `alias startwmaker='sudo enter-chroot -n sid xinit'` to your `/home/chronos/
 
 ### Helpful configurations
 
+* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc $$ echo "exect wmaker --no-clip"`
 * To change themes easily without installing too many other packages try: `sudo apt-get install lxappearance`
 * For a proper Delete key, use `bindsym $mod+BackSpace exec xdotool key Delete` in your i3 config
 
