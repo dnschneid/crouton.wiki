@@ -1,4 +1,4 @@
-# Using i3 in crouton 
+# Using WMaker in crouton 
 
 1. Create a chroot with X11:  
 `$ sudo sh ~/Downloads/crouton -r sid -t x11 `
