@@ -17,7 +17,7 @@ add `alias startwmaker='sudo enter-chroot -n sid xinit'` to your `/home/chronos/
 
 ### Helpful configurations
 
-* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc $$ echo "exec wmaker --no-clip"`
+* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc && echo "exec wmaker --no-clip"`
 * To get trackpad working install synaptic: `sudo apt-get install xserver-xorg-input-synaptics`
 * To edit your synaptic settings, visit https://wiki.archlinux.org/index.php/Touchpad_Synaptics#Disable_touchpad_while_typing
 * To change configurations easily without installing too many other packages try: `WPrefs`
