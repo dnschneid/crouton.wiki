@@ -2,31 +2,47 @@
 
 * Step 1 - Format SD/USB 
 
-Take a USB or SD Card and format it to ext4 (sadly chrome OS does not do this by default)
+Open up ¨Crosh¨ by pressing ctrl+alt+t. (durr)
 
+`crosh> shell`
+
+`chronos@localhost / $ sudo su`
+
+`localhost /  # fdisk -l`
+
+`...`
+
+`localhost / # umount /dev/sdb1` or unmount your removable media in the GUI.
+
+`localhost / # mkfs -t ext4 /dev/sdb1`
+
+**NOTE: replace `/dev/sdb1` with the listed name of the external drive. **
+
+The system will automatically rename your sd card to: _**SD Card**_
+You can also use this resource to help you as well. (This way is harder and more complex.)
 [https://github.com/dnschneid/crouton/wiki/Format-external-storage](https://github.com/dnschneid/crouton/wiki/Format-external-storage)
 
 * Step 2 - Super Simple
 
-Plug USB/SD into Chromebook (durr)   
+Unplug and plug back in your removable storage.
 
 * Step 3 - Installation
 
-```sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/NAME OF DRIVE'```
+`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD\ Card'`
 
-Replacing DISTRO with the distro you wish to install, replacing ENVIRONMENT with the desktop environment you wish, and NAME OF DRIVE with the name of your external drive.
+Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONMENT` with the desktop environment that you wish. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
 
 * Step 4 - How To Run External Chroot
 
-```sudo sh '/media/removable/NAME OF DRIVE/bin/ENVIRONMENT' ```
+`sudo sh '/media/removable/SD\ Card/bin/ENVIRONMENT' `
 
 change ENVIRONMENT to what desktop environment you have and NAME OF DEVICE to the name of your external drive.
 
 * Step 5 - Remove External Chroot
 
-```sudo rm -r '/media/removable/NAME OF DRIVE/chroots/DISTRO'``` 
+`sudo rm -r '/media/removable/SD\ Card/chroots/DISTRO'`
 
- Replace DISTRO with whatever name of instalation (precise,trusty,sana,Kali-Rolling)
+ Replace DISTRO with whatever name of instalation (wheezy, jessie, stretch, buster, sid, Kali-Rolling, trusty, and xenial.) NOTE: there are other versions however, they may require extra effort to get them working.
 
 
 
