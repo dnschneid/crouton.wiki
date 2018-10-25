@@ -28,21 +28,23 @@ Unplug and plug back in your removable storage.
 
 * Step 3 - Installation
 
-`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD\ Card'`
+`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD Card'`
 
 Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONMENT` with the desktop environment that you wish. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
 
 * Step 4 - How To Run External Chroot
 
-`sudo sh '/media/removable/SD\ Card/bin/ENVIRONMENT' `
+`sudo sh '/media/removable/SD Card/bin/ENVIRONMENT' `
 
 change ENVIRONMENT to what desktop environment you have and NAME OF DEVICE to the name of your external drive.
 
 * Step 5 - Remove External Chroot
 
-`sudo rm -r '/media/removable/SD\ Card/chroots/DISTRO'`
+`sudo rm -r '/media/removable/SD Card/chroots/DISTRO'`
 
  Replace DISTRO with whatever name of instalation (wheezy, jessie, stretch, buster, sid, Kali-Rolling, trusty, and xenial.) NOTE: there are other versions however, they may require extra effort to get them working.
+
+**NOTE:** If at any point it outputs something along the lines of: `/media/removable/SD/... is not a valid prefix` Then you need to add a back slash after **_SD_** in **_SD CARD_** This is to tell the computer that there is a space and not just the end of the folder name.   Ex: `/media/removable/SD\ Card/...`
 
 
 
