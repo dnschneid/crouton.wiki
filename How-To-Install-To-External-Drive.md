@@ -34,9 +34,9 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 
 * Step 4 - How To Run External Chroot
 
-`sudo sh '/media/removable/NAME OF DEVICE/bin/ENVIRONMENT' `
+`sudo sh '/media/removable/SD Card/bin/ENVIRONMENT' `
 
-change ENVIRONMENT to what desktop environment you have and NAME OF DEVICE to the name of your external drive.
+change ENVIRONMENT to what desktop environment you have and _**SD Card**_ to the name of your external drive.
 
 * Step 5 - Remove External Chroot
 
