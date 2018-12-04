@@ -7,8 +7,18 @@ Order is important: be sure to mount directories before you mount subdirectories
 subdirectories of the following locations:
 
 * downloads: ~/Downloads
+
+  Anything in this folder is encrypted by ChromeOS using the logged in user profile, such that only that user may access it. ChromeOS may delete files from here if space gets low.
+
 * shared:    /mnt/stateful_partition/crouton/shared
+
+  Like chroots themselves, the contents of this directory can be accessed by anybody, without logging in.
+
 * encrypted: ~/crouton/shared
+
+  Like `downloads`, this folder is encrypted by ChromeOS. However, ChromeOS will not delete the contents of this directory.
+
+These directories are all managed by ChromeOS, not the chroot. That means they will not be included in chroot backups.
 
 *Inside* the chroot, any absolute or user-relative path (~/x or ~user/x) is OK. **Using a path that already exists in the chroot will result in that path being overmounted and difficult to access.**
 
