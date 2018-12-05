@@ -100,7 +100,7 @@ This is the easiest way to use JACK audio-applications:
 
 ## JACK to hardware
 
-> NOTE: This is not for the fainthearted. Only do this if you really need lowlatency / hardware-access, and dont care about audio-less chromeos-tabs.
+> NOTE: Only do this if you really need lowlatency / hardware-access.
 
 ### Set up ALSA
 Make sure ALSA is talking directly to the hardware via the earlier steps, as you will be running ALSA as your JACK driver backend.
