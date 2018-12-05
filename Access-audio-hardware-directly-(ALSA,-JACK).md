@@ -86,17 +86,17 @@ This is the easiest way to use JACK audio-applications:
 1. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
 2. click 'settings'-button
 3. Parameters-tab: 
-3.1 select driver 'alsa'
-3.2 select interface `chXXXXX (hw:1) (depends on architecture)
-3.3 leave 'realtime' unchecked
+   1. select driver 'alsa'
+   2. select interface `chXXXXX (hw:1) (depends on architecture)
+   3. leave 'realtime' unchecked
 4. Advanced-tab:
-4.1 Check 'No memory lock' and 'Soft-mode'
-4.2 Select Output 'Playback only' (duplex fails on my acer chromebook 14)
+   1. Check 'No memory lock' and 'Soft-mode'
+   2. Select Output 'Playback only' (duplex fails on my acer chromebook 14)
 5. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
 
 > If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 
-> Why like this? this way you can patch around audio from JACK applications, without having to manually stop/start cras outside the crouton. This is adviced if you switch a lot between chromeos and X, becausing stopping cras will stop youtube-audio e.g. 
+> Why like this? Well, this way both audio from chromeos & X will be audible simultaniously. Stopping / starting cras (needed for hardware-access below) will stop chromeos-audio (youtube-tabs e.g).
 
 ## JACK to hardware
 
