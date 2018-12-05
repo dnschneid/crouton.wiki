@@ -79,9 +79,9 @@ A prompt may pop up to enable realtime process priorities. Enter yes.
 
 
 
-## JACK to software (easy)
+## JACK (qjackctl) easy setup
 
-This is the easiest way to use JACK audio-applications:
+This will give you a quick startingpoint to use JACK audio-applications:
 
 1. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
 2. click 'settings'-button
@@ -96,7 +96,7 @@ This is the easiest way to use JACK audio-applications:
 
 > If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 
-> Why like this? Well, this is a nice startingpoint without having to stop/start cras (needed for hardware-access below). To simply enable sound in chromeos-tabs, just press the stop-button on qjackctl.
+> Why like this? Well, this is a nice startingpoint without having to stop/start cras (needed for hardware-access below). Once you've got this to work, you can finetune things (check realtime-option, tweak frames/periods for lower latency, and the instructions below).
 
 ## JACK to hardware
 
