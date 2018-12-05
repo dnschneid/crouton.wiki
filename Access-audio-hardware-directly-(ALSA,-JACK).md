@@ -60,8 +60,9 @@ Test ALSA controls with `alsamixer`. If you see the controls for your desired ha
 To go back to running audio on ChromeOS, change `type hw` to `type cras` in your `~/.asoundrc` and run 'sudo start cras'.
 
 ---
-## JACK to hardware
-### Install JACK
+## JACK
+
+### Installation
 JACK1 and JACK2 are almost completely compatible and both are actively maintained. That being said, you can only choose one...
 #### jackd2
 ```
@@ -75,6 +76,31 @@ sudo apt-get install jackd1
 You may need to remove jackd2.
 
 A prompt may pop up to enable realtime process priorities. Enter yes.
+
+
+
+## JACK to software (easy)
+
+This is the easiest way to use JACK audio-applications:
+
+1. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
+2. click 'settings'-button
+3. Parameters-tab: 
+3.1 select driver 'alsa'
+3.2 select interface `chXXXXX (hw:1) (depends on architecture)
+3.3 leave 'realtime' unchecked
+4. Advanced-tab:
+4.1 Check 'No memory lock' and 'Soft-mode'
+4.2 Select Output 'Playback only' (duplex fails on my acer chromebook 14)
+5. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
+
+> If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
+
+> Why like this? this way you can patch around audio from JACK applications, without having to manually stop/start cras outside the crouton. This is adviced if you switch a lot between chromeos and X, becausing stopping cras will stop youtube-audio e.g. 
+
+## JACK to hardware
+
+> NOTE: This is not for the fainthearted. Only do this if you really need lowlatency / hardware-access, and dont care about audio-less chromeos-tabs.
 
 ### Set up ALSA
 Make sure ALSA is talking directly to the hardware via the earlier steps, as you will be running ALSA as your JACK driver backend.
