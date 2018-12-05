@@ -96,7 +96,7 @@ This is the easiest way to use JACK audio-applications:
 
 > If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 
-> Why like this? Well, this way both audio from chromeos & X will be audible simultaniously. Stopping / starting cras (needed for hardware-access below) will stop chromeos-audio (youtube-tabs e.g).
+> Why like this? Well, this is a nice startingpoint without having to stop/start cras (needed for hardware-access below). To simply enable sound in chromeos-tabs, just press the stop-button on qjackctl.
 
 ## JACK to hardware
 
