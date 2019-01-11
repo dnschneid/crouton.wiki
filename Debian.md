@@ -5,6 +5,6 @@ Sure, but it doesn't include many useful packages by default though so you need 
 # How do I install it?
 `cd`
 
-`sudo sh ~/Downloads/crouton **-r <available Debian distribution>**'
+`sudo sh ~/Downloads/crouton **-r <available Debian distribution>**`
 
-for a DE other than xfce4, use '-f [available DE]'
+for a DE other than xfce4, use `-f [available DE]`
