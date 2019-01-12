@@ -23,6 +23,10 @@ It is worth noting that neither of these autostart lines will have any effect if
 
 4. lxterminal: I like to add lxterminal to the left-hand Application Launch Bar. It is too tedious to describe in detail, just right-click on the panel and select panel settings. You'll figure it out...
 
+***
+
+EDIT: The following no longer seems to be necessary. I just installed a fresh chroot using -r trusty and -t lxde,xorg,xiwi,keyboard and the video worked without a glitch!
+
 5. If you not yet tweaked your xorg settings, refer to this hack:
 
 [https://github.com/dnschneid/crouton/wiki/Fix-intel-xorg-problems-in-crouton](https://github.com/dnschneid/crouton/wiki/Fix-intel-xorg-problems-in-crouton)  
