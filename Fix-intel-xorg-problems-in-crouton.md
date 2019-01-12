@@ -1,3 +1,13 @@
+This may no longer be an issue. I just installed a fresh chroot,
+
+`sudo sh ~/Downloads/crouton -r trusty -t lxde,xorg,xiwi,keyboard`
+
+and fired it up with no problems whatsoever:
+
+`sudo startlxde -b -X xorg'
+
+~James
+***
 This is going to be tricky. Regardless of your release and target, there are several possible problems you can have while running your chroot with xorg:
 
 1. Black screen when entering the chroot desktop
