@@ -16,7 +16,7 @@ Addendum: If you set a default sound device, CRAS will cease to appear in alsami
         card 1
     }
 
-A sound chip in your Chromebook can have more than 1 "card": for my Acer Chromebook 11 C740, card 0 is the HDMI and card 1 is the analog, which is what I use. Your setup may be different. This strange looking appears to resemble the C programming language, which I never learned. Anyhow, you can install this file, then restart your chroot to see which "card" appears first when you use alsamixer.
+A sound chip in your Chromebook can have more than 1 "card": for my Acer Chromebook 11 C740, card 0 is the HDMI and card 1 is the analog, which is what I use. Your setup may be different. This strange looking code appears to resemble the C programming language, which I never learned. Anyhow, you can install this file, then restart your chroot to see which "card" appears first when you use alsamixer.
 
 If you do wish to disable cras, the correct command is a follows:
 
