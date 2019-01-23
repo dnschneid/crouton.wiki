@@ -38,7 +38,7 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 
 change ENVIRONMENT to what desktop environment you have and _**SD Card**_ to the name of your external drive.
 
-* Step 5 - Remove External Chroot
+### HELP! It died and I need to clear the carcass.
 
 `sudo rm -r '/media/removable/SD Card/chroots/DISTRO'`
 
