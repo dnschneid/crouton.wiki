@@ -1,3 +1,23 @@
+EDIT - Here is another take on handling your chroots power situation (see below for original post):
+
+Before creating or updating your chroot, go over the VT2 (Ctrl-Alt-F2), login in as chronos, then type
+
+`sudo initctl stop powerd`
+
+and press Enter. This will absolutely prevent your Chromebook from going to sleep. In this case, you can still setup your Chromebook to "sleep when inactive" if you wish to conserve power. Note that after the above command, the brightness controls will no longer work. After your install or update is complete, type
+
+`sudo initctl start powerd`
+
+and press Enter. Finally, in your chroot, make sure you include the following line in your /etc/rc.local:
+
+`croutonpowerd -i &`
+
+All entries in /etc/rc.local must end with the space ampersand in order for crouton's prepare script to work properly. Since your chroot does not actually "boot up", the prepare script permits you to activate servers, mount drives, and do other stuff that would be part of the "init" process of a full install.
+
+Thanks, James
+
+***
+
 My Acer Chromebook 11 C740 runs Crouton quite well. However, if I'm storing the chroot on an SD card, and the Chromebook goes to sleep, if forgets where my SD card is located. Then, I can't eject it from File Manager or the command line, and have to power down and reboot. Then I have to run a command like,
 
 `sudo fsck /dev/sdb`
