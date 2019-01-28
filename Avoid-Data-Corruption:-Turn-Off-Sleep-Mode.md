@@ -24,6 +24,10 @@ My Acer Chromebook 11 C740 runs Crouton quite well. However, if I'm storing the 
 
 and wait for it to clean up the file system: if it even can, that is.
 
+***
+UPDATE: After losing data for the umpteenth time with a chroot mounted on an SD card, I have gone back to locating my chroots on the Chromebook's SSD. Then I use an SD card or external USB drive to hold my user data.
+***
+
 Turn off Screen Lock (under People) and then disable sleep mode (under Device, Power). Do not even allow the screen to turn off if inactive. You can always lock your Chromebook manually of you need to.
 
 Hope this saves you hours of frustration from losing data.
