@@ -4,7 +4,7 @@ Before creating or updating your chroot, go over the VT2 (Ctrl-Alt-F2), login in
 
 `sudo initctl stop powerd`
 
-and press Enter. This will absolutely prevent your Chromebook from going to sleep. In this case, you can still setup your Chromebook to "sleep when inactive" if you wish to conserve power. Note that after the above command, the brightness controls will no longer work. After your install or update is complete, type
+and press Enter. This will absolutely prevent your Chromebook from going to sleep. In this case, you can still configure your Chromebook to "sleep when inactive" if you wish to conserve power. Note that after the above command, the brightness controls will no longer work. After your install or update is complete, type
 
 `sudo initctl start powerd`
 
