@@ -14,6 +14,8 @@ and press Enter. Finally, in your chroot, make sure you include the following li
 
 All entries in /etc/rc.local must end with the space ampersand in order for crouton's prepare script to work properly. Since your chroot does not actually "boot up", the prepare script permits you to activate servers, mount drives, and do other stuff that would be part of the "init" process of a full install.
 
+NOTE: Many crouton users have reported having to turn off, disable, or uninstall xscreensaver in order to prevent chroot crashes. All I can suggest is, do a burn in test: Setup your chroot, and let it run all night/day with/without the screensaver and see what happens. For safety's sake, mount your chroot in the "normal" place, i.e., your Chromebook's SSD card, prior to moving it to an external location.
+
 Thanks, James
 
 ***
