@@ -34,8 +34,12 @@ and wait for it to clean up the file system: if it even can, that is.
 UPDATE: After losing data for the umpteenth time with a chroot mounted on an SD card, I have gone back to locating my chroots on the Chromebook's SSD. Then I use an SD card or external USB drive to hold my user data.
 ***
 
-Turn off Screen Lock (under People) and then disable sleep mode (under Device, Power). Do not even allow the screen to turn off if inactive. You can always lock your Chromebook manually of you need to.
+Turn off Screen Lock (under People) and then disable sleep mode (under Device, Power). Do not even allow the screen to turn off if inactive. You can always lock your Chromebook manually if you need to.
 
 Hope this saves you hours of frustration from losing data.
 
-Having said all this, in all honesty, your chroot will likely tend to crash from time to time, especially if you have only 2 GB RAM and a 16 GB SSD, as does my C740. Crouton is the cleverest script I have ever seen for running Linux in a chroot jail. However, if you wish for greater stability, a full Linux install is the way to go.
+Having said all this, in all honesty, your chroot will likely tend to crash from time to time, especially if you have only 2 GB RAM and a 16 GB SSD, as does my C740, and more especially, if the chroot is stored on an external MicroSD card.
+
+Crouton is the cleverest script I have ever seen for running Linux in a chroot jail. However, if you wish for greater stability, a full Linux install may be the best way to go.
+
+Thanks ~James
