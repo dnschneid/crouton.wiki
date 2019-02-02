@@ -62,6 +62,8 @@ Test ALSA controls with `alsamixer`. If you see the controls for your desired ha
 To go back to running audio on ChromeOS, change `type hw` to `type cras` in your `~/.asoundrc` and run 'sudo start cras'.
 
 EDIT: Once again, there is no such command, it needs to be `sudo initctl start cras`
+
+
 COMMENT: In my testing, there was no performance improvement: it seems to be sufficient to add the .asoundrc file.
 
 ---
