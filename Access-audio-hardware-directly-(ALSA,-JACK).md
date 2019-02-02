@@ -117,7 +117,7 @@ Make sure ALSA is talking directly to the hardware via the earlier steps, as you
 sudo stop cras
 ```
 
-EDIT: The correct commands are `sudo initctl stop cras` and `sudo initctl start cras'
+EDIT: The correct commands are `sudo initctl stop cras` and `sudo initctl start cras`
 
 ### Set up realtime process priorities
 #### Edit security policy configuration
