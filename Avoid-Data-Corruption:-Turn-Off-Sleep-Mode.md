@@ -1,3 +1,7 @@
+UPDATE - Since going back to storing my chroot on the built-in SSD, I've experienced almost no stability issues. Worse case is logging out of my chroot, then logging back in too quickly, requiring me to unmount the chroot:
+
+`sudo unmount-chroot xenial -y -f` or whatever your chroot name is.
+
 EDIT - Here is another take on handling your chroots power situation (see below for original post):
 
 Before creating or updating your chroot, go over the VT2 (Ctrl-Alt-F2), login in as chronos, then type
