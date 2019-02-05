@@ -2,6 +2,14 @@ UPDATE - Since going back to storing my chroot on the built-in SSD, I've experie
 
 `sudo unmount-chroot xenial -y -f` or whatever your chroot name is.
 
+A possible cause of crashes is switching back and forth between your chroot and ChomeOS, especially when switching to your chroot while a screensaver is running, which can result in a black screen. To get back to ChromeOS, try these steps:
+
+1. Press Shift-Ctrl-Alt-F1 (left arrow)
+2. Press Ctrl-Alt-F2 (right arrow)
+3. Press Ctrl-Alt-F1 (left arrow)
+
+Now you should be back at ChromeOS.
+
 EDIT - Here is another take on handling your chroots power situation (see below for original post):
 
 Before creating or updating your chroot, go over the VT2 (Ctrl-Alt-F2), login in as chronos, then type
