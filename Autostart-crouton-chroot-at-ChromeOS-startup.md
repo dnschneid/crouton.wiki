@@ -23,7 +23,7 @@ sudo sh ~/Downloads/rw-rootfs
 and follow the prompts.
  - Now, make sure you **reboot** to put 'rootfs' in a read-write state. 
   
-[ If you prefer *not* to use `rw-rootfs`, you can run `/usr/share/vboot/bin/make_dev_ssd.sh` directly but this is recommended for *powerusers* ;) only ]
+[ If you prefer *not* to use `rw-rootfs`, you can run ~~`/usr/share/vboot/bin/make_dev_ssd.sh`~~ `/usr/libexec/debugd/helpers/dev_features_rootfs_verification` directly but this is recommended for *powerusers* ;) only ]
   
 #### **Step 2.** 
 Next, you have to place one or possibly two custom config scripts in the ```/etc/init``` folder. <br>
