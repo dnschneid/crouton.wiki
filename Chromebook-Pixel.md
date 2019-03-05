@@ -156,7 +156,7 @@ And you should have the latest version:
 
 `(xenial)xxxx@localhost:~$ blender -v`
 
-`Blender 2.79 (sub 0)`
+`Blender 2.80 (sub 45)`
 
 Now, get ~on with some work~ modelling and rendering!
 
