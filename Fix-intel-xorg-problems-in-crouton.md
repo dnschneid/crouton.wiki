@@ -1,3 +1,7 @@
+Moderator(s): This entire post needs to be deleted. Following these instructions will likely make it impossible to watch videos.
+
+***
+
 This may no longer be an issue. I just installed a fresh chroot,
 
 `sudo sh ~/Downloads/crouton -r trusty -t lxde,xorg,xiwi,keyboard`
