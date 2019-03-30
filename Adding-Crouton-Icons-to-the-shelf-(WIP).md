@@ -1,3 +1,10 @@
-# Preperation
+# kickoff
 To get this working, this will use three things.
-Passwordless SSH (and ssh server), Crostini, and Crouton.
+Passwordless SSH (and ssh server), Crostini, and Crouton.  
+# Crouton setup  
+Let's be admin, so sudo isn't nagging  
+`$ sudo su`
+First, port 80 needs to be open, install iptables to do so  
+`$ sudo apt-get install iptables -y`  
+To open the port every launch, use  
+`$ echo '/sbin/iptables -I INPUT -p tcp --dport 22 -j ACCEPT' >> /etc/rc.local`
