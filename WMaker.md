@@ -1,6 +1,7 @@
 For the dozens of us (dozens!) who still prefer Window Maker's fast, efficient, and highly stable window manager, it is very easy to quickly install in crouton using x11.
 
 # Using WMaker in crouton 
+The below assumes you've installed crouton (your chromebook is in developer mode and you've followed instructions to install crouton):
 
 1. Create a chroot with X11:  
 `$ sudo sh ~/Downloads/crouton -r sid -t x11 `
@@ -17,7 +18,7 @@ add `alias startwmaker='sudo enter-chroot -n sid xinit'` to your `/home/chronos/
 
 ### Helpful configurations
 
-* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc && echo "exec wmaker --no-clip"`
+* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc && echo "exec wmaker --no-clip --no-doc"`
 * To get trackpad working install synaptic: `sudo apt-get install xserver-xorg-input-synaptics`
 * To edit your synaptic settings, visit https://wiki.archlinux.org/index.php/Touchpad_Synaptics#Disable_touchpad_while_typing
 * To change configurations easily without installing too many other packages try: `WPrefs`
