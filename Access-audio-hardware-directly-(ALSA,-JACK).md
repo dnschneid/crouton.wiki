@@ -20,9 +20,7 @@ slee2 hwaudio video sudo plugdev audio input
 ```
 ### Stop CRAS
 
-Make sure you've stopped CRAS, or else it will hold on to your audio device. In either ChromeOS or your chroot, run `sudo stop cras`
-
-EDIT: There is no such command: The correct command is `sudo initctl stop cras`
+Make sure you've stopped CRAS, or else it will hold on to your audio device. In either ChromeOS or your chroot, run `sudo initctl stop cras`
 
 ### Configure ALSA
 
@@ -59,9 +57,7 @@ ctl.!default {
 #### Test
 Test ALSA controls with `alsamixer`. If you see the controls for your desired hardware device and not CRAS, congrats!
 
-To go back to running audio on ChromeOS, change `type hw` to `type cras` in your `~/.asoundrc` and run 'sudo start cras'.
-
-EDIT: Once again, there is no such command, it needs to be `sudo initctl start cras`
+To go back to running audio on ChromeOS, change `type hw` to `type cras` in your `~/.asoundrc` and run 'sudo initctl start cras'.
 
 
 COMMENT: In my testing, there was no performance improvement: it seems to be sufficient to add the .asoundrc file.
@@ -114,10 +110,10 @@ Make sure ALSA is talking directly to the hardware via the earlier steps, as you
 
 ### Stop CRAS
 ```
-sudo stop cras
+sudo initctl stop cras
 ```
 
-EDIT: The correct commands are `sudo initctl stop cras` and `sudo initctl start cras`
+(to start cras once again, run `sudo initctl start cras`)
 
 ### Set up realtime process priorities
 #### Edit security policy configuration
