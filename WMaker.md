@@ -11,14 +11,16 @@ The below assumes you've installed crouton (your chromebook is in developer mode
 `$ sudo apt-get install wmaker`
 4. Add `exec wmaker` to ~/.xinitrc:  
 `$ echo "exec wmaker" > ~/.xinitrc`
-5. Launch wmaker directly from the crosh shell:  
+5. Exit the chroot:
+`$exit`
+6. Launch wmaker directly from the crosh shell:  
 `$ sudo enter-chroot xinit`
-6. Create an alias for starting in wmaker:  
+7. Create an alias for starting in wmaker:  
 add `alias startwmaker='sudo enter-chroot -n sid xinit'` to your `/home/chronos/user/.bashrc` (chromeos)
 
 ### Helpful configurations
 
-* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc && echo "exec wmaker --no-clip --no-doc"`
+* start xterm automatically by adding it to .xinitrc. Try `echo "xterm &" > ~/.xinitrc && echo "exec wmaker --no-clip --no-dock" >> ~/.xinitrc`
 * To get trackpad working install synaptic: `sudo apt-get install xserver-xorg-input-synaptics`
 * To edit your synaptic settings, visit https://wiki.archlinux.org/index.php/Touchpad_Synaptics#Disable_touchpad_while_typing
 * To change configurations easily without installing too many other packages try: `WPrefs`
