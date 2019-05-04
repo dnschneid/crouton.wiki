@@ -34,9 +34,8 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 
 * Step 4 - How To Run External Chroot
 
-`sudo sh '/media/removable/SD Card/bin/ENVIRONMENT' `
-
-change ENVIRONMENT to what desktop environment you have and _**SD Card**_ to the name of your external drive.
+`cd /media/removable/Sd\ Card/bin`
+`sudo startunity`
 
 ### HELP! It died and I need to clear the carcass.
 
