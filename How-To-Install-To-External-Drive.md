@@ -35,6 +35,7 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 * Step 4 - How To Run External Chroot
 
 `cd /media/removable/Sd\ Card/bin`
+
 `sudo startunity`
 
 ### HELP! It died and I need to clear the carcass.
