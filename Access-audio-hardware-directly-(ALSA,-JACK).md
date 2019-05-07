@@ -80,27 +80,26 @@ You may need to remove jackd2.
 
 A prompt may pop up to enable realtime process priorities. Enter yes.
 
+## JACK TO CRAS (easiest setup)
 
+The beauty of this solution, is that JACK basically gets rerouted to `cras`. 
+No need to stop/start cras (which is needed for JACK to hardware, in case you *really* want hyperlow latency).
 
-## JACK (qjackctl) easy setup
+1. recommended: get pulseauydio out of our way: `apt-get purge pulseaudio; rm /usr/share/alsa/alsa.conf.d/*-pulseaudio*`
+2. just run `/usr/bin/jackd -r -s -v -d alsa -P cras &` 
+3. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
 
-This will give you a quick startingpoint to use JACK audio-applications:
+Voila!
 
-1. recommended: get pulseaudio out of our way: `apt-get purge pulseaudio; rm /usr/share/alsa/alsa.conf.d/*-pulseaudio*`
-2. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
-3. click 'settings'-button
-4. Parameters-tab: 
-   1. select driver 'alsa'
-   2. select interface `chXXXXX (hw:1) (depends on architecture)
-   3. leave 'realtime' unchecked
-5. Advanced-tab:
-   1. Check 'No memory lock' and 'Soft-mode'
-   2. Select Output 'Playback only' (duplex fails on my acer chromebook 14)
-6. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
+> Now put step #2 in a startupscript (`/etc/X11/xinit/xinitrc` or a windowmanager-startupscript), so it starts automatically. If you start `qjackctl` now, it will connect to the jackd-server above.
 
-> If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
+### Why not start jackd thru qjackctl?
 
-> Why like this? Well, this is a nice startingpoint without having to stop/start cras (needed for hardware-access below). Once you've got this to work, you can finetune things (check realtime-option, tweak frames/periods for lower latency, and the instructions below).
+Qjackctl offers many configuration options, however cras does not always show up as device (maybe because it doesn't always expose its input channels?)
+A logical workaround would be to select 'Playback only' instead of 'duplex', however this mode seems to fail as well (for example on an acer chromebook 14) because only leaves us selecting hardware devices (which is currently in use by cras). Running jackd with only the '-P cras' flag seems hard in qjackctl.
+
+> NO ERRORS BUT NO SOUND? simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
+` or a windowmanager-startupscript)
 
 ## JACK to hardware
 
@@ -114,7 +113,7 @@ Make sure ALSA is talking directly to the hardware via the earlier steps, as you
 sudo initctl stop cras
 ```
 
-(to start cras once again, run `sudo initctl start cras`)
+(this means chrome will not play youtube-videos etc. To start cras once again, run `sudo initctl start cras`)
 
 ### Set up realtime process priorities
 #### Edit security policy configuration
