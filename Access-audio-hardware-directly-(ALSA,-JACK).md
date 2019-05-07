@@ -1,4 +1,4 @@
-For most use cases, audio works just fine with CRAS; `ALSA to CRAS` is supported out of the box by crouton, and `JACK to CRAS` can be set up via [these steps](https://github.com/dnschneid/crouton/issues/826#issuecomment-43496827).
+For most use cases, audio works just fine with CRAS; `ALSA to CRAS` is supported out of the box by crouton, and `JACK to CRAS` is the most convenient way to run JACK apps.
 
 However, direct access to hardware may be desired for more latency-sensitive audio applications. The following is a guide on setting up ALSA and JACK access to hardware on a crouton chroot.
 
@@ -95,10 +95,11 @@ Voila!
 
 ### Why not start jackd thru qjackctl?
 
-Qjackctl offers many configuration options, however cras does not always show up as device (maybe because it doesn't always expose its input channels?)
-A logical workaround would be to select 'Playback only' instead of 'duplex'. However this fails (on an acer chromebook) because qjackctl seems to prefer with real hardware devices only (which is currently in use by cras). Running jackd with only the '-P cras' flag seems hard in qjackctl.
+Qjackctl offers many configuration options, however cras does not show up as device.
+Qjackctl seems to list only hardware devices (which are currently in use / blocked by cras), and not software interfaces (like 'cras'). There is a workaround: typing 'cras' directly in the device-dropdown, however this is easy to forget & very counter-intuitive. You can still go this route ofcourse, but [you have been warned](https://github.com/dnschneid/crouton/issues/826#issuecomment-43496827).
 
-> NO ERRORS BUT NO SOUND? simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
+
+> NO ERRORS BUT NO SOUND using qjackctl? Increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 ` or a windowmanager-startupscript)
 
 ## JACK to hardware
