@@ -96,7 +96,7 @@ Voila!
 ### Why not start jackd thru qjackctl?
 
 Qjackctl offers many configuration options, however cras does not always show up as device (maybe because it doesn't always expose its input channels?)
-A logical workaround would be to select 'Playback only' instead of 'duplex', however this mode seems to fail as well (for example on an acer chromebook 14) because only leaves us selecting hardware devices (which is currently in use by cras). Running jackd with only the '-P cras' flag seems hard in qjackctl.
+A logical workaround would be to select 'Playback only' instead of 'duplex'. However this fails (on an acer chromebook) because qjackctl seems to prefer with real hardware devices only (which is currently in use by cras). Running jackd with only the '-P cras' flag seems hard in qjackctl.
 
 > NO ERRORS BUT NO SOUND? simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 ` or a windowmanager-startupscript)
