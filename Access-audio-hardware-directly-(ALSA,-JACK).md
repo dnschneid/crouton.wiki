@@ -86,16 +86,17 @@ A prompt may pop up to enable realtime process priorities. Enter yes.
 
 This will give you a quick startingpoint to use JACK audio-applications:
 
-1. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
-2. click 'settings'-button
-3. Parameters-tab: 
+1. recommended: get pulseaudio out of our way: `apt-get purge pulseaudio; rm /usr/share/alsa/alsa.conf.d/*-pulseaudio*`
+2. install and launch qjackctl (`apt-get install qjackctl && qjacktl`)
+3. click 'settings'-button
+4. Parameters-tab: 
    1. select driver 'alsa'
    2. select interface `chXXXXX (hw:1) (depends on architecture)
    3. leave 'realtime' unchecked
-4. Advanced-tab:
+5. Advanced-tab:
    1. Check 'No memory lock' and 'Soft-mode'
    2. Select Output 'Playback only' (duplex fails on my acer chromebook 14)
-5. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
+6. test it: run `jack_simple_client` in the terminal and press CTRL-C to stop the audio.
 
 > If you don't hear any sound, simply increase the Frames/Period-number in the 'Parameters'-tab (512 or bigger), and stop/start qjackctl.
 
