@@ -28,13 +28,13 @@ Unplug and plug back in your removable storage.
 
 * Step 3 - Installation
 
-`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD Card'`
+`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD\ Card'`
 
 Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONMENT` with the desktop environment that you wish. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
 
 * Step 4 - How To Run External Chroot
 
-`cd /media/removable/Sd\ Card/bin`
+`cd /media/removable/SD\ Card/bin`
 
 `sudo startunity`
 
