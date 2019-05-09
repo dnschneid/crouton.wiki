@@ -36,7 +36,7 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 
 `cd /media/removable/SD\ Card/bin`
 
-`sudo startunity`
+`sudo sh startunity`
 
 ### HELP! It died and I need to clear the carcass.
 
