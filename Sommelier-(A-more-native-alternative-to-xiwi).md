@@ -1,5 +1,5 @@
 # Basic Concepts
-`sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. Sadly it currently does not support GPU-acceleration. It was designed for the chrostini VM, however early versions of it can be used within crouton with relative ease.
+`sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. Sadly it currently does not support GPU-acceleration. It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
 # Set up
 ### Download
 The first step in setting up sommelier is to download it. The version that works the best with crouton currently is the commit [1382ce084cc40790340d672e8b62ec47733cb860](https://chromium.googlesource.com/chromiumos/containers/sommelier/+/1382ce084cc40790340d672e8b62ec47733cb860). You can easily download it as a .tar.gz file [here](https://chromium.googlesource.com/chromiumos/containers/sommelier/+archive/1382ce084cc40790340d672e8b62ec47733cb860.tar.gz).
