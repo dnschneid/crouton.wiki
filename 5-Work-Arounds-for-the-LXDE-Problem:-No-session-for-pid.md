@@ -40,7 +40,7 @@ Last but not least, execute the following command:
 
 `openbox --replace & exit`
 
-Now exit the desktop, putting a checkmark in the "Save Session" box (if this is your first visit, it will already be checked. Next time you startxfce4, you'll be running openbox with xfce menus. It's really quite nice. I name by chroot xenial-xflx for this hybrid solution.
+Now exit the desktop, putting a checkmark in the "Save Session" box (if this is your first visit, it will already be checked). Next time you startxfce4, you'll be running openbox with xfce menus. It's really quite nice. I name my chroot xenial-xflx for this hybrid solution.
 
 5. Someone on here has published a way to actually fix the LXDE problem, located here:
 
