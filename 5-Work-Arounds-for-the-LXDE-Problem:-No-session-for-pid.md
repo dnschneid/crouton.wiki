@@ -30,7 +30,10 @@ At any rate, you get both openbox menus as well as lxpanel menus. Now, to launch
 
 `sudo enter-chroot -b -n xenial xinit`
 
-You get to have your cake and eat it too! NOTE: Solution #3 works quite well for debian stretch also.
+You get to have your cake and eat it too! 
+
+NOTE#1: To exit openbox, right-click on the desktop and choose "exit".
+NOTE#2: This solution works quite well for debian stretch also; actually, for any distro!
 
 4. Install these 2 targets when setting up xenial: xfce and lxde (plus whatever else you wish, of course). The 1st time you launch startxfce4, accept the default configuration. Drag the top bar to the bottom, and make the short bottom bar vertical and drag to the right side of the screen, not too far above the main bar.
 
