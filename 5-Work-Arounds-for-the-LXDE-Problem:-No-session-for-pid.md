@@ -2,7 +2,7 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 1. Ignore the error. Wait until you see the black screen, then press Esc to view the error, and press Esc again. Sometimes you may see the error first, and you may have to click OK to continue. If you leave LXDE running most of the time, this could work for you.
 
-2. Install the lxde target in trusty instead. Current versions of important programs like handbrake, guvcview, openshot,and simplescreenrecorder are available from respected PPA's. You'll never face this error in trusty.
+2. Install the lxde target in trusty instead. Current versions of important programs like handbrake, guvcview,  openshot,and simplescreenrecorder are available from respected PPA's. You'll never face this error in trusty.
 
 3. Go ahead and install lxde normally, but then create an .xinitrc file, which will look something like this:
 
@@ -12,7 +12,7 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 `exec openbox`
 
-The above only scratches the surface of what can be done using openbox and lxpanel. After I had installed menu, openbox-menu, and games-toys, I created the folllowing .xinitrc:
+The above only scratches the surface of what can be done using openbox and lxpanel. After I had installed menu, openbox-menu, and games-toys, I created the following .xinitrc:
 
     croutonpowerd -i &
     syndaemon -i 2 -K -d &
