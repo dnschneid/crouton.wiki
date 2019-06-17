@@ -2,7 +2,15 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 1. Ignore the error. Wait until you see the black screen, then press Esc to view the error, and press Esc again. Sometimes you may see the error first, and you may have to click OK to continue. If you leave LXDE running most of the time, this could work for you.
 
+
+***
+
+
 2. Install the lxde target in trusty instead. Current versions of important programs like handbrake, guvcview,  openshot, and simplescreenrecorder are available from respected PPA's. You'll never face this error in trusty.
+
+
+***
+
 
 3. Go ahead and install lxde normally, but then create an .xinitrc file, which will look something like this:
 
@@ -79,6 +87,10 @@ NOTE#1: To exit openbox, right-click on the desktop and choose "exit".
 
 NOTE#2: This solution works quite well for debian stretch also; actually, for any distro!
 
+
+***
+
+
 4. Install these 2 targets when setting up xenial: xfce and lxde (plus whatever else you wish, of course). The 1st time you launch startxfce4, accept the default configuration. Drag the top bar to the bottom, and make the short bottom bar vertical and drag to the right side of the screen, not too far above the main bar.
 
 Next, under settings, configure "Preferred Programs" and choose PCManFM as your file manager, and lxterminal as your default terminal.
@@ -88,6 +100,11 @@ Last but not least, execute the following command:
 `openbox --replace & exit`
 
 Now exit the desktop, putting a checkmark in the "Save Session" box (if this is your first visit, it will already be checked). Next time you startxfce4, you'll be running openbox with xfce menus. It's really quite nice. I name my chroot xenial-xflx for this hybrid solution.
+
+
+
+***
+
 
 5. Someone on here has published a way to actually fix the LXDE problem, located here:
 
