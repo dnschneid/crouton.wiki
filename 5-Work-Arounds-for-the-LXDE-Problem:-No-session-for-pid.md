@@ -6,7 +6,7 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 3. Go ahead and install lxde normally, but then create an .xinitrc file, which will look something like this:
 
-    # This is a comment
+    This is a comment (omit)
     xsetroot -solid teal &
     lxpanel &
     exec openbox
