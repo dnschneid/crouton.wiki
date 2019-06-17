@@ -12,7 +12,48 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 `exec openbox`
 
-(Author's note: the above is code, but indenting each line 4 spaces didn't work, it appeared as 1 line.)
+(Author's note: the above was supposed to be a block of code, but indenting each line 4 spaces didn't work, it appeared as 1 line, so I had to put line breaks. You don't need line breaks in your own code.)
+
+Those of you who are familiar with openbox know that you don't need lxpanel to get menus: you can get those by right-clicking the desktop. However, you need to create a menu.xml file in your home directory, under .config/openbox:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    
+    <openbox_menu xmlns="http://openbox.org/"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="http://openbox.org/
+                    file:///usr/share/openbox/menu.xsd">
+
+    <menu id="root-menu" label="Openbox 3">
+      <item label="Terminal emulator">
+        <action name="Execute"><execute>x-terminal-emulator</execute></action>
+      </item>
+      <item label="Web browser">
+        <action name="Execute"><execute>x-www-browser</execute></action>
+      </item>
+      <!-- This requires the presence of the 'menu' package to work -->
+      <menu id="/Debian" />
+    
+      <menu execute="openbox-menu lxde-applications.menu" id="apps" label="Applications"/>
+    
+      <separator />
+      <menu id="client-list-menu" />
+      <separator />
+      <item label="ObConf">
+        <action name="Execute"><execute>obconf</execute></action>
+      </item>
+      <item label="Reconfigure">
+        <action name="Reconfigure" />
+      </item>
+      <item label="Restart">
+        <action name="Restart" />
+      </item>
+      <separator />
+      <item label="Exit">
+        <action name="Exit" />
+      </item>
+    </menu>
+    
+    </openbox_menu>
 
 The above only scratches the surface of what can be done using openbox and lxpanel. After I had installed menu, openbox-menu, and games-toys, I created the following .xinitrc:
 
