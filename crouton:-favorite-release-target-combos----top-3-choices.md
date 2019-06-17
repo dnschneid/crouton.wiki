@@ -8,6 +8,6 @@ You can add the extra goodies to each of the above. For example:
 
 `sudo sh ~/Downloads/crouton -r trusty -t lxde,xorg,xiwi,keyboard`
 
-lxde is my favorite DE (Desktop Environment), but it's very bare bones, and needs some manual tweaking in order to work well. The lxde target, in my experience, only works properly in trusty; in other releases, you get the irritating "no pid for session" error.
+lxde is my favorite DE (Desktop Environment), but it's very bare bones, and needs some manual tweaking in order to work well. The lxde target, in my experience, only works properly in trusty; in other releases, you get the irritating "no session for pid" error.
 
 James
