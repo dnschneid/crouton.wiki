@@ -2,7 +2,7 @@ EDIT: The procedure below no longer works: VideoLan has withdrawn the links! The
 
 `sudo apt-get install libdvd-pkg/xenial`
 
-WHat this does, is downloads the libdvdcss-2 code, and compiles it using only dependencies from trusty, thus not messing up your trusty install.
+What this does, is downloads the libdvdcss-2 code, and compiles it using only dependencies from trusty, thus not messing up your trusty install.
 
 
 ***
