@@ -6,9 +6,11 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 3. Go ahead and install lxde normally, but then create an .xinitrc file, which will look something like this:
 
-xsetroot -solid teal &
-lxpanel &
-exec openbox
+`xsetroot -solid teal &`
+
+`lxpanel &`
+
+`exec openbox`
 
 (Author's note: the above is code, but indenting each line 4 spaces didn't work, it appeared as 1 line.)
 
