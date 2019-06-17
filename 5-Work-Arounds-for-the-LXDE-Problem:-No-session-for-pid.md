@@ -6,10 +6,11 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 3. Go ahead and install lxde normally, but then create an .xinitrc file, which will look something like this:
 
-    This is a comment (omit)
-    xsetroot -solid teal &
-    lxpanel &
-    exec openbox
+xsetroot -solid teal &
+lxpanel &
+exec openbox
+
+(Author's note: the above is code, but indenting each line 4 spaces didn't work, it appeared as 1 line.)
 
 The above only scratches the surface of what can be done using openbox and lxpanel. After I had installed menu, openbox-menu, and games-toys, I created the following .xinitrc:
 
