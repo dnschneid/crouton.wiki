@@ -1,3 +1,17 @@
+The below instructions carry a  downside: you may be replacing a distro's firmware with older versions. In most cases, all you need is 2 files from the Chromebook, without which the mic of your internal soundcard will simply not work. This is specific to each Chromebook, so I can only show you an example for an Acer Chromebook 11 C740:
+
+From the shell, `cd /etc/modprobe.d` then `ls -l`. I find a file called alsa-auron_paine.conf. After executing `cat alsa-auron_pain.conf`, you will see this:
+
+options snd_hda_intel model=auron_paine patch=,auron_paine_alsa.fw
+
+Ah ha!!! Gotcha!!! You will need to copy alsa-auron_paine.conf to /etc/modprobe.d, and auron_pain_alsa.fw to /lib/formware.
+
+After this, reboot your Linux install and use alsamixer to configure your sound card: the built-in mic now works!!!
+
+
+***
+
+
 Where can you find the firmware you need to do a full install of Linux on your Chromebook? From the Chromebook itself! Especially the sound card...
 
 The following may be considered experimental. I have found it to work on my Acer Chromebook 11 C740, using Debian Stretch, as well as Lubuntu 14.04.1, 16.04.1, and 18.04.1.
