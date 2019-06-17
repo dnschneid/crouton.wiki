@@ -4,7 +4,7 @@ From the shell, `cd /etc/modprobe.d` then `ls -l`. I find a file called alsa-aur
 
 options snd_hda_intel model=auron_paine patch=,auron_paine_alsa.fw
 
-Ah ha!!! Gotcha!!! You will need to copy alsa-auron_paine.conf to /etc/modprobe.d, and auron_pain_alsa.fw to /lib/formware.
+Ah ha!!! Gotcha!!! You will need to copy alsa-auron_paine.conf to /etc/modprobe.d, and auron_pain_alsa.fw to /lib/firmware.
 
 After this, reboot your Linux install and use alsamixer to configure your sound card: the built-in mic now works!!!
 
