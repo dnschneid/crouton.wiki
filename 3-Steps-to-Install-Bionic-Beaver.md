@@ -16,6 +16,10 @@ The following trick will allow you to install bionic:
 
 The preceding command will install a minimal X11 subsystem.
 
+Also running the following command resolves an immediate issue with the responsiveness of the trackpad under bionic, which doesn't exist on xenial:
+
+'sudo apt-get install xorg-xserver-input-synaptics'
+
 3. Finally, finish your setup with something like,
 
 `sudo crouton -r bionic -t x11,extension,keyboard -u`
