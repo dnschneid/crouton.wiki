@@ -25,3 +25,6 @@ Read more:
 Good Luck running Buster. It seems surprisingly stable while giving very current versions of packages.
 
 ~James
+
+Experienced this problem when installing FreeCAD and LibreCAD on an old Chromebook HP G4 running Kali (kernel 3.8). The solution in my case was `sudo strip --remove-section=.note.ABI-tag /usr/lib/x86_64-linux-gnu/libQt5Core.so.5`
+-jernic
