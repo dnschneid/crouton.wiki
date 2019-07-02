@@ -1,0 +1,1 @@
+I forgot my password and now i cant go back too ChromeOs help Please 
