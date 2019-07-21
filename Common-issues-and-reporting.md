@@ -3,8 +3,9 @@ Most issues can be fixed by downloading a fresh installer, and updating your chr
  - Remove any existing installer from your `Downloads` folder.
  - Fetch a fresh installer: [https://goo.gl/fd3zc](https://goo.gl/fd3zc)
  - Open a crosh shell (Ctrl-Alt-T, then type `shell`)
+ - Prep the installer with: `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton` 
  - Figure out the name of your chroot(s). If you do not know, `sudo edit-chroot -a` (on recent enough crouton), or `sudo ls /usr/local/chroots` will provide you with a list of chroot names.
- - Run an update: `sudo sh ~/Downloads/crouton -n chrootname -u`, where `chrootname` is the name of your chroot, 
+ - Run an update: `sudo crouton -n chrootname -u`, where `chrootname` is the name of your chroot, 
 make sure there are no errors.
  - Reboot: shutdown completely and restart.
  - Try starting your chroot again.
