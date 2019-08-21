@@ -16,7 +16,7 @@ If you install the lxde target in xenial, launching with startlxde yields an ann
 
 `xsetroot -solid teal &`
 
-`lxpanel &`
+`lxpanel --profile LXDE &`
 
 `exec openbox`
 
@@ -74,7 +74,7 @@ The above only scratches the surface of what can be done using openbox and lxpan
     xsetroot -solid teal &
     xfishtank -d &
     xplanet -background 0x008080 -latitude 33.689 -longitude -86.6833 &
-    lxpanel &
+    lxpanel --profile LXDE &
     exec openbox
 
 At any rate, you get both openbox menus as well as lxpanel menus. Now, to launch your desktop, go:
