@@ -1,3 +1,9 @@
+The below is way overblown. All in the world you need to do is change your power settings so the Chromebook doesn't sleep when it's inactive & the power's turned on. Be sure this setting's in place before creating or updating a chroot. If you wish the screen to turn off, that's fine. Just don't let it sleep. Always be sure the unit is plugged in before creating or updating a chroot.
+
+
+***
+
+
 UPDATE - Since going back to storing my chroot on the built-in SSD, I've experienced almost no stability issues. Worse case is logging out of my chroot, then logging back in too quickly, requiring me to unmount the chroot:
 
 `sudo unmount-chroot xenial -y -f` or whatever your chroot name is.
