@@ -6,7 +6,7 @@
 
 My choice so far is #4.
 
-My computer is an Acer Chromebook 11 C740 with 16GB SDD and 2GB RAM. A minimal install of LXDE or Lubuntu requires only 2-3 GB. Adding graphics, sound, and video packages, another 2-3 GB. Even after allowing 2 GB for the virtual memory, I still have 7 GB left. Under ChromeOS, you only have 9 GB to play with.
+My computer is an Acer Chromebook 11 C740 with 16GB SDD and 2GB RAM. A minimal install of LXDE or Lubuntu requires only 2-3 GB. Adding graphics, sound, and video packages, another 2-3 GB. Even after allowing 2 GB for the virtual memory, I still have 7 GB left. Under ChromeOS, you only have 9 GB to play with before doing anything.
 
 The universal problem seems to be getting the internal mic to work. Here is a quote from another article I wrote (please see [Firmware for Your Linux Install](https://github.com/dnschneid/crouton/wiki/Firmware-for-your-Linux-install):
 
