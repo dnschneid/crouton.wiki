@@ -4,7 +4,8 @@ For the dozens of us (dozens!) who still prefer Window Maker's fast, efficient, 
 The below assumes you've installed crouton (your chromebook is in developer mode and you've followed instructions to install crouton):
 
 1. Create a chroot with X11:  
-`$ sudo sh ~/Downloads/crouton -r sid -t x11 ` (use the `-e` flag for encryption)
+`$ sudo sh ~/Downloads/crouton -r sid -t x11 ` 
+(add the `-e` flag for encryption)
 2. Enter the chroot:  
 `$ sudo enter-chroot -n sid`
 3. Install wmaker:  
