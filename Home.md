@@ -47,6 +47,7 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
 
 ### [[awesome]]
 ### [[i3]]
+### [[wmaker|Window Maker (GNUstep]]
 ### [[crouton in a Chromium OS window (xiwi)]]
 ### [[Sommelier (A more native alternative to xiwi)]]
 
