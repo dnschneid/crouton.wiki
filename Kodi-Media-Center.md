@@ -29,7 +29,12 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 - exit chroot with 'exit'
 - update xenial kde with 'sudo sh ~/Downloads/crouton -t kde -u' Comment: fixes mouse problem.
 - start xenial kde with sudo startkde
-- kodi install instructions coming
+- run the terminal mode from System.
+- Type the following as below, one line at a time.
+
+- sudo apt-get install -y python-software-properties-  pkg-config software-properties-common
+- sudo add-apt-repository ppa:team-xbmc/ppa
+- sudo apt-get update && sudo apt-get install -y kodi
 
 
 ## TODO
