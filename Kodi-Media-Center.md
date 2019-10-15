@@ -13,6 +13,10 @@ Kodi is a target that can be installed with `-t kodi`.
 
 ## My personal recommendation
 I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t kodi -n kodi`
+Also add the following commands: 'sudo enter-chroot kodi'
+                                 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose'
+                                 'exit'
+Then update the whle thing by using: 'sudo sh ~/Downloads/crouton-t kodi -n kodi -u' (forces an update)                                 
 
 ## Tested With: (feel free to add your model)
 - Acer C720 (peppy)
