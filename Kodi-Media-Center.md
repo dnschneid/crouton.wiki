@@ -25,9 +25,9 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 - See above to enter Developer mode.
 - Start with 'sudo sh ~/Downloads/crouton -t kde'
 - Enter chroot with 'sudo enter-chroot'
-- Update graphics with 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose' , mouse will not work
+- Update graphics with 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose' , Comment: mouse will not work
 - exit chroot with 'exit'
-- update xenial kde with 'sudo sh ~/Downloads/crouton -t kde -u fixes mouse problem.
+- update xenial kde with 'sudo sh ~/Downloads/crouton -t kde -u' Comment: fixes mouse problem.
 - start xenial kde with sudo startkde
 - kodi install instructions coming
 
