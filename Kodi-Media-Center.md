@@ -10,7 +10,9 @@ Kodi is a target that can be installed with `-t kodi`.
 - volume is separate from ChromeOS. (make sure it's turned up in chromeos)
 - DOES NOT work with kiwi/extension
 - ChromeOS power management is disabled while kodi is running, this will prevent it from dimming the monitor or suspending while using kodi.  However, this also means if kodi is running in the background, power management will be disabled as well.
-
+- Samsung XE303C12 Chromebook needs t have kodi installed as below, then xserver has to be installed from chroot, then
+  xorg and xiwi need to be installed as an update to kodi, then kodi shold be runnable.
+ 
 ## My personal recommendation
 I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t kodi -n kodi`
 
