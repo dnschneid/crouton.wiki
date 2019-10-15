@@ -16,6 +16,7 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 
 ## Tested With: (feel free to add your model)
 - Acer C720 (peppy)
+- Samsung XE303C12 Chromebook 
 - Toshiba Chromebook 2 (swanky)
 
 ## TODO
