@@ -13,15 +13,24 @@ Kodi is a target that can be installed with `-t kodi`.
 
 ## My personal recommendation
 I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t kodi -n kodi`
-Also add the following commands: 'sudo enter-chroot kodi'
-                                 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose'
-                                 'exit'
-Then update the whle thing by using: 'sudo sh ~/Downloads/crouton-t kodi -n kodi -u' (forces an update)                                 
 
 ## Tested With: (feel free to add your model)
 - Acer C720 (peppy)
-- Samsung XE303C12 Chromebook (Not yet finished testing, will provide solution to graphics problems).
+- Samsung XE303C12 Chromebook (Daisy) Does not work at all, see below for instructions to make Kodi work with
+                                      Samsung XE303c12 Chromebook).
 - Toshiba Chromebook 2 (swanky)
+
+## Instructions for setting up on Samsung Chromebook XEC303C12.
+
+See above to enter Developer mode.
+Start with 'sudo sh ~/Downloads/crouton -t kde'
+Enter chroot with 'sudo enter-chroot'
+Update graphics with 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose' , mouse will not work
+exit chroot with 'exit'
+update xenial kde with 'sudo sh ~/Downloads/crouton -t kde -u fixes mouse problem.
+start xenial kde with sudo startkde
+
+
 
 ## TODO
 - Fluff out info regarding Kodi uses
