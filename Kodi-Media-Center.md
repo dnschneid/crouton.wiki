@@ -34,7 +34,7 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 
 - sudo apt-get install -y python-software-properties pkg-config software-properties-common
 - sudo add-apt-repository ppa:team-xbmc/ppa
-- sudo aptget build-dep kodi
+- sudo apt-get build-dep kodi
 - sudo apt-get update && sudo apt-get install -y kodi
 
 
