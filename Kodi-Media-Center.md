@@ -22,21 +22,8 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 
 ## Instructions for setting up on Samsung Chromebook XEC303C12.
 
-- See above to enter Developer mode.
-- Start with 'sudo sh ~/Downloads/crouton -t kde'
-- Enter chroot with 'sudo enter-chroot'
-- Update graphics with 'sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose' , Comment: mouse will not work
-- exit chroot with 'exit'
-- update xenial kde with 'sudo sh ~/Downloads/crouton -t kde -u' Comment: fixes mouse problem.
-- start xenial kde with sudo startkde
-- run the terminal mode from System.
-- Type the following as below, one line at a time.
-
-- sudo apt-get install -y python-software-properties pkg-config software-properties-common
-- sudo add-apt-repository ppa:team-xbmc/ppa
-- sudo apt-get build-dep kodi
-- sudo apt-get update && sudo apt-get install -y kodi
-
+- See above to install kodi chroot.
+- Instructions fr fixing graphics problems coming soon.
 
 ## TODO
 - Fluff out info regarding Kodi uses
