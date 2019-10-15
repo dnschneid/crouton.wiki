@@ -32,8 +32,9 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 - run the terminal mode from System.
 - Type the following as below, one line at a time.
 
-- sudo apt-get install -y python-software-properties-  pkg-config software-properties-common
+- sudo apt-get install -y python-software-properties pkg-config software-properties-common
 - sudo add-apt-repository ppa:team-xbmc/ppa
+- sudo aptget build-dep kodi
 - sudo apt-get update && sudo apt-get install -y kodi
 
 
