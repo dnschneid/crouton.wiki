@@ -59,8 +59,9 @@ Test ALSA controls with `alsamixer`. If you see the controls for your desired ha
 
 To go back to running audio on ChromeOS, change `type hw` to `type cras` in your `~/.asoundrc` and run 'sudo initctl start cras'.
 
-
-COMMENT: In my testing, there was no performance improvement: it seems to be sufficient to add the .asoundrc file.
+***
+COMMENT: Setting your default sound card will immediately make cras disappear from alsamixer unless you specifically type cras into the device name field (F6). However, in my case, disabling cras prevents audacity from starting. It seems to be unnecessary to stop cras for any reason. --> CroutonGeek
+***
 
 ---
 ## JACK
