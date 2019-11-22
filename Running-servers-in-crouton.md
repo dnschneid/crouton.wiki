@@ -50,4 +50,4 @@ umask 007
 [ -d /var/run/mysqld ] || install -m 755 -o mysql -g root -d /var/run/mysqld
 /usr/sbin/mysqld &
 ```
-3. save with ctrl+x
+3. save with ctrl+s
