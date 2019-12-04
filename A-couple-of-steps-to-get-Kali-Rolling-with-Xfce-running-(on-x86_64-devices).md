@@ -11,4 +11,3 @@
        d. exit
 
 3. sudo crouton -r kali-rolling -t xfce -u
-4. (Optional - To get PulseAudio working) - sudo crouton -r kali-rolling -t audio -u
