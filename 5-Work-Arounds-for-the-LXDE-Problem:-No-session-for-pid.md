@@ -87,6 +87,8 @@ NOTE#1: To exit openbox, right-click on the desktop and choose "exit".
 
 NOTE#2: This solution works quite well for debian stretch also; actually, for any distro!
 
+NOTE#3: Remember, this is not a true desktop environment. Copy & Paste between apps will not work, neither will the Crouton extension.
+
 
 ***
 
