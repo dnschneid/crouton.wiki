@@ -2,9 +2,9 @@
 #2. Install Android apps
 #3. Install crouton
 #4. Install "regular" Linux
-#5. Sell it on eBay
+#5. All the above
 
-My choice so far is #4.
+My choice so far is #5.
 
 My computer is an Acer Chromebook 11 C740 with 16GB SDD and 2GB RAM. A minimal install of LXDE or Lubuntu requires only 2-3 GB. Adding graphics, sound, and video packages, another 2-3 GB. Even after allowing 2 GB for the virtual memory, I still have 7 GB left. Under ChromeOS, you only have 9 GB to play with before doing anything.
 
@@ -22,6 +22,4 @@ After this, reboot your Linux install and use alsamixer to configure your sound 
 
 ***
 
-#5 is only partially tongue-in-cheek. To me it is fascinating to watch Google develop a market for the web-oriented device.
-
-Thank you, David Schneider & company for crouton! It has helped me to learn much about my Chromebook!
+#5 Thank you, David Schneider & company for crouton! It has helped me to learn much about my Chromebook!
