@@ -33,7 +33,9 @@ Should work fine on all releases (it does not use kernel 3.4, nor is Haswell-bas
 
 ### ARM-based Chromebooks
 
-No support at all. Also, the hardware only supports OpenGL ES.
+Technically possible, but would require a lot of work and there are currently no guides on how to do it.
+
+Most people just dual boot and use a mainline kernel with Mesa drivers (such as Panfrost) instead (vendor drivers only support GLES).
 
 ### Tools to check hardware acceleration support
 
