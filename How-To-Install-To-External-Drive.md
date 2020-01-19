@@ -28,7 +28,9 @@ Unplug and plug back in your removable storage.
 
 * Step 3 - Installation
 
-`sudo sh -e ~/Downloads/crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD Card'`
+Download a fresh installer from: https://goo.gl/fd3zc  
+`sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`  
+`sudo crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD Card'`  
 
 Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONMENT` with the desktop environment that you wish. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
 
@@ -39,7 +41,7 @@ Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONM
 
 `cd /media/removable/SD\ Card/bin`
 
-`sudo sh startunity`
+`sudo startunity`
 
 ### HELP! It died and I need to clear the carcass.
 
