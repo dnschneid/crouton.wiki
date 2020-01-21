@@ -1,13 +1,13 @@
 ### Learn to talk to Crouton
 
-* List **targets** (``-t``): ``sh ~/Downloads/crouton -t help``  
-or `sh ~/Downloads/crouton -t list`
-* List supported Linux **releases** (``-r``): ``sh ~/Downloads/crouton -r list``  
+* List **targets** (``-t``): ``crouton -t help``  
+or `crouton -t list`
+* List supported Linux **releases** (``-r``): ``crouton -r list``  
 * List all installed **chroot names** (``-a``): ``sudo edit-chroot -a``  
 * List all installed **chroot names with croutonversion** (``-al``): ``sudo edit-chroot -al``  
 * Check the crouton **version** (must run *within* a chroot): ``croutonversion -u -c`` (run ``croutonversion -h`` for more info)  
-* **Update** a chroot: ``sudo sh ~/Downloads/crouton -u -n chrootname``. Note: this will update crouton and all installed targets. 
-* **Update** a chroot while adding new target(s): ``sudo sh ~/Downloads/crouton -u -n chrootname -t targets_you_want_to_install_separated_by_commas``   
+* **Update** a chroot: ``sudo crouton -u -n chrootname``. Note: this will update crouton and all installed targets. 
+* **Update** a chroot while adding new target(s): ``sudo crouton -u -n chrootname -t targets_you_want_to_install_separated_by_commas``   
 * **Backup** a chroot to an SD Card: ``sudo edit-chroot -f /media/removable/SD\ Card/ -b chrootname`` (assumes the name of your SD Card is "SD Card")
 * **Backup** a chroot to a USB drive: ``sudo edit-chroot -f /media/removable/your_path_on_drive -b chrootname`` 
 * **Restore** from a backup: ``sudo edit-chroot -f /media/removable/your_path_on_drive -r chrootname``
