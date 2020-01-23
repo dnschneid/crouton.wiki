@@ -6,6 +6,12 @@ $ gvfs-mount smb://servername/sharename$
 ```
 in an Ubuntu chroot should work without issues (as tested on a chroot running Bionic). You will get prompted interactively for username, domain/workspace (if applicable), and password; use the -a option if you must authenticate anonymously. Your mount should appear in ~/.gvfs/, though you may need gvfs-bin and gvfs-fuse installed for it to appear; also note that even though _gvfs-mount_ is deprecated in favor of _gio mount_, the syntax is interchangeable. Consider this method before compiling your own CIFS kernel modules.
 
+**Note:** if `gio mount smb://servername/sharename` return spurious "volume doesn’t implement mount" error, try 
+```
+$ dbus-launch bash
+```
+first, then issue the `gio mount smb://servername/sharename` command from the new bash command line.
+
 **Note:** This should work on a standard chroot with no additional smb packages installed.  
 Mounting smb shares in a chroot is easy. It can be done with browsing with for example file manager "pcmanfm". On LXDE this is the default file manager on xfce we have thunar.
 Thunar gave me an error: `Failed to open "/ on ".` Still have to do research on what the problem is.
