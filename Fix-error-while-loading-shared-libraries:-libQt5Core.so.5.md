@@ -28,3 +28,10 @@ Good Luck running Buster. It seems surprisingly stable while giving very current
 
 Experienced this problem when installing FreeCAD and LibreCAD on an old Chromebook HP G4 running Kali (kernel 3.8).<br/>The solution in my case was:<br/>`sudo strip --remove-section=.note.ABI-tag /usr/lib/x86_64-linux-gnu/libQt5Core.so.5`<br/>
 -jernic
+
+This fixed the error
+
+`error while loading shared libraries: libQt5Core.so.5: cannot open shared object file: No such file or directory`
+
+when running `systemdgenie` as part of an [ArchWSL install](https://github.com/yuk7/ArchWSL/wiki/Known-issues#systemdsystemctl). Thanks. 
+- thomasn
