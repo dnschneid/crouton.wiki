@@ -12,7 +12,7 @@ Test the install with this command
 
 `xinit`
 
-A small xterm window will open against a black background. Press <ctrl>-d to exit
+A small xterm window will open against a black background. Press ctrl-d to exit
 
 C. Install openbox
 
@@ -59,7 +59,7 @@ After the above, we need to tweak the .xinitrc file so it appears like this
     lxpanel &
     exec openbox
 
-After saving the changes, you now need to exit openbox. <right-click> and choose Exit.
+After saving the changes, you now need to exit openbox. Close your terminal with ctrl-d, then right-click on the "desktop" and choose Exit.
 
 Finally, from within the chroot, execute
 
