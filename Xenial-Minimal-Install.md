@@ -39,7 +39,7 @@ Test your new GUI with the same command we used before
 
 `xinit`
 
-You will see a teal-colored background and a cursor. <right-click> using the touchpad, then click on the top item, Terminal Emulator. A very nice xterm will open up with easily readable green letters against a black background.
+You will see a teal-colored background and a cursor. right-click using the touchpad, then click on the top item, Terminal Emulator. A very nice xterm will open up with easily readable green letters against a black background.
 
 Congratulations! You can now install anything else you wish from the terminal. What follows is merely a suggestion.
 
