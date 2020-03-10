@@ -48,7 +48,7 @@ Congratulations! You can now install anything else you wish from the terminal. W
 
 We will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, type this command
 
-`sudo apt-get lxpanel lxapperance lxsession-edit lxsession-logout lxterminal leafpad pcmanfm`
+`sudo apt-get lxpanel lxapperance lxsession-edit lxterminal leafpad pcmanfm`
 
 After the above, we need to tweak the .xinitrc file so it appears like this
 
