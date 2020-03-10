@@ -46,3 +46,6 @@ Congratulations! You can now install anything else you wish from the terminal. W
 
 ***
 
+We will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, type this command
+
+`sudo apt-get lxpanel lxapperance lxsession-edit lxterminal leafpad pcmanfm`
