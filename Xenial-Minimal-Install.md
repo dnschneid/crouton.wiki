@@ -12,7 +12,7 @@ Test the install with this command
 
 `xinit`
 
-A small xterm window will open against a black background. Press <ctrl>d to exit
+A small xterm window will open against a black background. Press <ctrl>-d to exit
 
 C. Install openbox
 
