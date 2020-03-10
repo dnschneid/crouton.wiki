@@ -1,10 +1,10 @@
-1. Create the ability to have a GUI
+A. Create the ability to have a GUI
 
 sudo sh ~/Downloads/crouton -r xenial -t x11
 
 (The above will take a little while)
 
-2. When the above completes, enter your chroot
+B. When the above completes, enter your chroot
 
 sudo enter-chroot
 
@@ -14,13 +14,13 @@ xinit
 
 A small xterm window will open against a black background. Press <ctrl>d to exit
 
-3. Install openbox
+C. Install openbox
 
 sudo apt-get install openbox menu nano
 
 (The above will take a little while)
 
-4. We need to create a few configuration files
+D. We need to create a few configuration files
 
 nano .Xresources
 
