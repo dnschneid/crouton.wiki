@@ -48,4 +48,23 @@ Congratulations! You can now install anything else you wish from the terminal. W
 
 We will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, type this command
 
-`sudo apt-get lxpanel lxapperance lxsession-edit lxterminal leafpad pcmanfm`
+`sudo apt-get lxpanel lxapperance lxsession-edit lxsession-logout lxterminal leafpad pcmanfm`
+
+After the above, we need to tweak the .xinitrc file so it appears like this
+
+`nano .xinitrc'
+
+    xsetroot -solid teal &
+    xrdb .Xresources &
+    lxpanel &
+    exec openbox
+
+After saving the changes, you now need to exit openbox. <right-click> and choose Exit.
+
+Finally, from within the chroot, execute
+
+`xinit'
+
+You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a black terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>.
+
+At this point, you have a usable system!
