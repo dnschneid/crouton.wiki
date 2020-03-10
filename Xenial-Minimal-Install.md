@@ -1,35 +1,35 @@
 A. Create the ability to have a GUI
 
-sudo sh ~/Downloads/crouton -r xenial -t x11
+`sudo sh ~/Downloads/crouton -r xenial -t x11`
 
 (The above will take a little while)
 
 B. When the above completes, enter your chroot
 
-sudo enter-chroot
+`sudo enter-chroot`
 
 Test the install with this command
 
-xinit
+`xinit`
 
 A small xterm window will open against a black background. Press <ctrl>d to exit
 
 C. Install openbox
 
-sudo apt-get install openbox menu nano
+`sudo apt-get install openbox menu nano`
 
 (The above will take a little while)
 
 D. We need to create a few configuration files
 
-nano .Xresources
+`nano .Xresources`
 
     xterm*font:10x20
     xterm*geometry:80x25
     xterm*background:black
     xterm*foreground:green
 
-nano .xinitrc
+`nano .xinitrc`
 
     xsetroot -solid teal &
     xrdb .Xresources &
@@ -37,7 +37,7 @@ nano .xinitrc
 
 Test your new GUI with the same command we used before
 
-xinit
+`xinit`
 
 You will see a teal-colored background and a cursor. <right-click> using the touchpad, then click on the top item, Terminal Emulator. A very nice xterm will open up with easily readable green letters against a black background.
 
