@@ -52,7 +52,7 @@ We will use some "spare parts" from LXDE to create a more usable environment. Wh
 
 After the above, we need to tweak the .xinitrc file so it appears like this
 
-`nano .xinitrc'
+`nano .xinitrc`
 
     xsetroot -solid teal &
     xrdb .Xresources &
@@ -63,8 +63,8 @@ After saving the changes, you now need to exit openbox. <right-click> and choose
 
 Finally, from within the chroot, execute
 
-`xinit'
+`xinit`
 
 You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a black terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>.
 
-At this point, you have a usable system!
+At this point, you have a usable system! You can tweak other settings same as you would in LXDE, and add other packages.
