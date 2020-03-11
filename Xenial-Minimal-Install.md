@@ -52,7 +52,8 @@ Exit your "desktop" and chroot. Now update your chroot with
 
 The above will not add any heavy overhead or space, and will enable url handling, copy & paste, Chromebook keys, etc.
 
-Enter your chroot. Now we will use some "spare parts" from LXDE to create a more usable environment.
+Enter your chroot. Now we will use some "spare parts" from LXDE to create a more usable environment
+
 `sudo apt-get install lxsession lxterminal lxsession-edit lxappearance leafpad`
 
 After the above, we need to tweak the .xinitrc file so it appears something like this
@@ -72,7 +73,7 @@ After saving the changes, from within the chroot, execute
 
 `xinit`
 
-You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color. Under Advanced, click "Show menus provided by window managers" and apply the changes, click ok.
+You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color. Under Advanced, click "Show menus provided by window managers" and apply the changes, click OK.
 
 At this point, you have a more usable system! You can tweak other settings similar as you would in LXDE, and add other packages, without encountering the errors associated with installing the LXDE "target" from crouton.
 
