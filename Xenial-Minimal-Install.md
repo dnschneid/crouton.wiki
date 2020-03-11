@@ -69,7 +69,12 @@ After the above, we need to tweak the .xinitrc file so it appears something like
     lxpanel &
     exec openbox
 
-After saving the changes, from within the chroot, execute
+Now is a great time to fix the double-click interval with
+
+`nano .gtkrc-2.0.mine` and add the code `gtk-double-click-time=1000`
+
+
+After all the above, from within the chroot, execute
 
 `xinit`
 
