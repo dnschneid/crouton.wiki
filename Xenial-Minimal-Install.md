@@ -46,25 +46,33 @@ Congratulations! You can now install anything else you wish from the terminal. W
 
 ***
 
-We will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, type this command
+First, update your chroot with `sudo sh ~/Downloads/crouton -n xenial -t keyboard,extension`
 
-`sudo apt-get lxpanel lxapperance lxsession-edit lxterminal leafpad pcmanfm`
+The above will not add any heavy overhead or space, and will enable url handling, copy & paste, Chromebook keys, etc.
+
+Now we will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, or after exiting the "desktop" and now back in the chroot, type this command
+
+`sudo apt-get install lxsession lxterminal lxsession-edit lxappearance leafpad`
 
 After the above, we need to tweak the .xinitrc file so it appears like this
 
 `nano .xinitrc`
 
-    xsetroot -solid teal &
     xrdb .Xresources &
+    croutonpowerd -i &
+    syndaemon -i 2 -K -d &
+    xscreensaver -no-splash &
+    pcmanfm --desktop --profile LXDE &
+    lxpanel --profile LXDE &
     lxpanel &
     exec openbox
 
-After saving the changes, you now need to exit openbox. Close your terminal with ctrl-d, then right-click on the "desktop" and choose Exit.
+After saving the changes, you now need to exit openbox, if you haven't already: close your terminal with ctrl-d, then right-click on the "desktop" and choose Exit.
 
 Finally, from within the chroot, execute
 
 `xinit`
 
-You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a black terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>.
+You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color. Under Advanced, click "Show menus provided by window managers" and apply the changes, click ok.
 
-At this point, you have a usable system! You can tweak other settings same as you would in LXDE, and add other packages.
+At this point, you have a more usable system! You can tweak other settings similar as you would in LXDE, and add other packages, without encountering the errors associated with installing the LXDE "target" from crouton.
