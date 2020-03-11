@@ -78,7 +78,9 @@ After all the above, from within the chroot, execute
 
 `xinit`
 
-You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color. Under Advanced, click "Show menus provided by window managers" and apply the changes, click OK.
+You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Customize Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color or image. Under Advanced, click "Show menus provided by window managers" and apply the changes, click OK.
+
+By the way, the wallpapers are located in `/usr/share/lxde/wallpapers`
 
 At this point, you have a more usable system! You can tweak other settings similar as you would in LXDE, and add other packages, without encountering the errors associated with installing the LXDE "target" from crouton.
 
