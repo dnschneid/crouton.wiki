@@ -86,4 +86,6 @@ At this point, you have a more usable system! You can tweak other settings simil
 
 To kickstart your session from ChromeOS, from the shell, type the following command
 
-`sudo enter-chroot -n xenial -b xinit`
+`sudo enter-chroot -b xinit`
+
+This assumes you only this single chroot.
