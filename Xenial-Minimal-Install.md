@@ -46,15 +46,16 @@ Congratulations! You can now install anything else you wish from the terminal. W
 
 ***
 
-First, update your chroot with `sudo sh ~/Downloads/crouton -n xenial -t keyboard,extension`
+Exit your "desktop" and chroot. Now update your chroot with
+
+`sudo sh ~/Downloads/crouton -n xenial -t keyboard,extension`
 
 The above will not add any heavy overhead or space, and will enable url handling, copy & paste, Chromebook keys, etc.
 
-Now we will use some "spare parts" from LXDE to create a more usable environment. While still in the terminal, or after exiting the "desktop" and now back in the chroot, type this command
-
+Enter your chroot. Now we will use some "spare parts" from LXDE to create a more usable environment.
 `sudo apt-get install lxsession lxterminal lxsession-edit lxappearance leafpad`
 
-After the above, we need to tweak the .xinitrc file so it appears like this
+After the above, we need to tweak the .xinitrc file so it appears something like this
 
 `nano .xinitrc`
 
@@ -67,12 +68,14 @@ After the above, we need to tweak the .xinitrc file so it appears like this
     lxpanel &
     exec openbox
 
-After saving the changes, you now need to exit openbox, if you haven't already: close your terminal with ctrl-d, then right-click on the "desktop" and choose Exit.
-
-Finally, from within the chroot, execute
+After saving the changes, from within the chroot, execute
 
 `xinit`
 
 You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey terminal), choose Preferences, and Configure Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and apply/click <OK>. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color. Under Advanced, click "Show menus provided by window managers" and apply the changes, click ok.
 
 At this point, you have a more usable system! You can tweak other settings similar as you would in LXDE, and add other packages, without encountering the errors associated with installing the LXDE "target" from crouton.
+
+To kickstart your session from ChromeOS, from the shell, type the following command
+
+`sudo enter-chroot -n xenial -b xinit`
