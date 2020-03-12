@@ -1,8 +1,10 @@
 A. Create the ability to have a GUI
 
-`sudo sh ~/Downloads/crouton -r xenial -t x11,xorg,keyboard,extension`
+`sudo sh ~/Downloads/crouton -r xenial -t x11,keyboard,extension`
 
 (The above will take a little while)
+
+NOTE: xorg acceleration will not work in this setup method, so it's not included as a target above.
 
 B. When the above completes, enter your chroot
 
