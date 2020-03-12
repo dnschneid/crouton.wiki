@@ -62,8 +62,7 @@ After the above, we need to tweak the .xinitrc file so it appears something like
     croutonpowerd -i &
     syndaemon -i 2 -K -d &
     xscreensaver -no-splash &
-    pcmanfm --desktop --profile LXDE &
-    lxpanel --profile LXDE &
+    pcmanfm --desktop &
     lxpanel &
     exec openbox
 
@@ -86,3 +85,5 @@ To kickstart your session from ChromeOS, from the shell, type the following comm
 `sudo enter-chroot -b xinit`
 
 This assumes you only this single chroot.
+
+Limitations: No xorg acceleration. For example, in SMplayer, use x11 instead xv for video. Also, cannot copy & paste between applications. However, the croutonurlhandler will work. You may have to manually press Shift-Ctrl-Alt-LeftArrow the 1st time.
