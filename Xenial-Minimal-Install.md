@@ -72,8 +72,6 @@ After all the above, from within the chroot, execute
 
 You will now see the LXDE menu at the bottom of the page. Click on its start icon (it looks like a grey or light-blue terminal), choose Preferences, and Customize Look and Feel. Under the widgets tab, change to Clearlooks, and under Icons, choose the Humanity theme, and click OK. Click on the start icon again, choose Preferences, Desktop Preferences, and choose a background color or image. Under Advanced, click "Show menus provided by window managers" and apply the changes, click OK.
 
-By the way, the wallpapers are located in `/usr/share/lxde/wallpapers`
-
 Now is a great time to fix the double-click interval with the following. Note that you'll have to exit the "desktop" and re-enter for this change to take effect.
 
 `nano .gtkrc-2.0.mine` and add the code `gtk-double-click-time=1000`
