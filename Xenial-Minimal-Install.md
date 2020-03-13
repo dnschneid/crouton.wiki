@@ -52,7 +52,7 @@ Exit your "desktop" and chroot.
 
 Enter your chroot. Now we will use some "spare parts" from LXDE to create a more usable environment
 
-`sudo apt-get install lxsession lxterminal lxsession-edit lxappearance leafpad`
+`sudo apt-get install pcmanfm lxpanel lxterminal lxappearance leafpad`
 
 After the above, we need to tweak the .xinitrc file so it appears something like this
 
