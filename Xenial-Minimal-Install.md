@@ -84,4 +84,4 @@ To kickstart your session from ChromeOS, from the shell, type the following comm
 
 This assumes you only this single chroot.
 
-Limitations: No xorg acceleration. For example, in SMplayer, use x11 instead xv for video. Also, cannot copy & paste between applications. However, the croutonurlhandler will work. You may have to manually press Shift-Ctrl-Alt-LeftArrow the 1st time.
+Limitations: No xorg acceleration. For example, in SMplayer, use x11 instead xv for video. Also, cannot copy & paste between applications. However, the croutonurlhandler will work. You may have to manually press Shift-Ctrl-Alt-LeftArrow the 1st time. No icons on the desktop, not a big deal. Trash can not visible, it's location is `.local/Share/Trash`, and you can empty trash with `rm -R .local/Share/Trash/*'.
