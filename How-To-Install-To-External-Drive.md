@@ -19,6 +19,9 @@ Open up ¨Crosh¨ by pressing ctrl+alt+t. (durr)
 **NOTE: replace `/dev/sdb1` with the listed name of the external drive. **
 
 The system will automatically rename your sd card to: _**SD Card**_
+
+**NOTE: If you are using a usb drive the system will rename your usb drive to _**USB Drive**_.**
+
 You can also use this resource to help you as well. (This way is harder and more complex.)
 [https://github.com/dnschneid/crouton/wiki/Format-external-storage](https://github.com/dnschneid/crouton/wiki/Format-external-storage)
 
@@ -30,9 +33,9 @@ Unplug and plug back in your removable storage.
 
 Download a fresh installer from: https://goo.gl/fd3zc  
 `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`  
-`sudo crouton -r DISTRO -t xiwi,ENVIRONMENT -p '/media/removable/SD Card'`  
+`sudo crouton -t ENVIRONMENT, xiwi -p '/media/removable/SD Card'`
 
-Replace `DISTRO` with the distribution you wish to install and replace `ENVIRONMENT` with the desktop environment that you wish. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
+Replace `ENVIRONMENT` with the desktop environment that  you wish to install. If you wish to install crouton without the Web Store attachment, just take out `xiwi,` when installing.
 
 **NOTE:** If at any point it outputs something along the lines of: `/media/removable/SD/... is not a valid prefix` Then you need to add a backslash after **_SD_** in **_SD CARD_** This is to tell the computer that there is a space and not just the end of the folder name.   Ex: `/media/removable/SD\ Card/...`
 
