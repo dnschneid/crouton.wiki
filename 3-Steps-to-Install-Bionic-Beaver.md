@@ -17,7 +17,9 @@ The following trick will allow you to install bionic:
 
    The preceding command will install a minimal X11 subsystem.
 
-   Also running the following command resolves an immediate issue with the responsiveness of the trackpad under bionic, which doesn't exist on xenial: `sudo apt-get install xserver-xorg-input-synaptics`. However, **this has been shown to lead to unresponsive keyboard/touchscreen on certain chromebooks** (like the Acer Spin 11). (SEE ADDENDUM BELOW)
+   Also running the following command resolves an immediate issue with the responsiveness of the trackpad under bionic, which doesn't exist on xenial: `sudo apt-get install xserver-xorg-input-synaptics`. However, **this has been shown to lead to unresponsive keyboard/touchscreen on certain chromebooks** (like the Acer Spin 11).
+
+(SEE ADDENDUM BELOW)
 
 3. Finally, finish your setup with something like,
 
