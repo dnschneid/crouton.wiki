@@ -23,7 +23,7 @@ Chrome/Chromium OS enables sysrq functionality on the F10/Volume Up key when the
 
 Installing crouton's keyboard target provides an xkb overlay that provides similar functions to bindings found in Chromium OS:
 
-`sudo sh -e ~/Downloads/crouton -t keyboard -u`
+`sudo crouton -t keyboard -u`
 
 In order to make the bindings active you will need to edit `/etc/default/keyboard`.  Change the line that starts with `XKBMODEL` to `XKBMODEL="chromebook"`. Your version of OS may require the keyboard model to be set in a different manner.
 
