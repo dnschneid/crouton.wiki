@@ -19,7 +19,7 @@ If you close the window, xiwi is still running.  You can get back to your window
 You can have xiwi chroots and xorg choots running simultaneously.  Usually it's not a good idea to run two instances of a desktop environment in the same chroot at the same time, but in most cases it's fine to run multiple xiwi single-application instances even alongside a desktop environment inside the same chroot.
 
 # Running full desktops in a window
-Once you have xiwi set up, launching your desktop is the same as if you were using xorg (i.e., `sudo startxfce4`).  An ongoing discussion is [here](https://plus.google.com/u/0/+FrancoisBeaufort/posts/JDVkXALPcNq).
+Once you have xiwi set up, launching your desktop is the same as if you were using xorg (i.e., `sudo startxfce4`).  
 
 # Running full desktops in a tab
 Example: `sudo startxfce4 -n chrootname -X xiwi-tab`
