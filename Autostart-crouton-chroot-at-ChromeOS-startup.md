@@ -43,7 +43,10 @@ sudo cp ~/Downloads/crouton.conf /etc/init/
 ```
 [ See Note 1. below for making changes to this file. ]
 
- - Use the same syntax to copy the `mnt-crouton.conf` file if you need it.
+ - Use the same syntax to copy the `mnt-crouton.conf` file, if you need it do:
+```
+sudo cp ~/Downloads/mnt-crouton.conf /etc/init/
+```
   
 #### **Step 3.** 
 Next, you can place a file named '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)' in your ```~/Downloads``` folder or the chroot parent folder ( `/usr/local/` by default ) for external control.  
