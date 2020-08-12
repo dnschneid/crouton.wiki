@@ -14,7 +14,7 @@ To do that, use: `sudo crossystem dev_boot_signed_only=1`
 
  - To obtain the file `rw-rootfs`, in a cros shell (crosh) do: 
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6690677/raw/817787b7a6d2ca5d8993b8d4c2311cfc2ae86ae4/rw-rootfs" -o ~/Downloads/rw-rootfs
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6690677/raw/rw-rootfs" -o ~/Downloads/rw-rootfs
 ```
  - Then, to run it, in a cros shell (crosh) do:  
 ```
@@ -23,7 +23,7 @@ sudo sh ~/Downloads/rw-rootfs
 and follow the prompts.
  - Now, make sure you **reboot** to put 'rootfs' in a read-write state. 
   
-[ If you prefer *not* to use `rw-rootfs`, you can run ~~`/usr/share/vboot/bin/make_dev_ssd.sh`~~ `/usr/libexec/debugd/helpers/dev_features_rootfs_verification` directly but this is recommended for *powerusers* ;) only ]
+[ If you prefer *not* to use the built-in checks of `rw-rootfs`, you can run ~~`/usr/share/vboot/bin/make_dev_ssd.sh`~~ `/usr/libexec/debugd/helpers/dev_features_rootfs_verification` directly ~but this is recommended for *powerusers* ;)~ only ]
   
 #### **Step 2.** 
 Next, you have to place one or possibly two custom config scripts in the ```/etc/init``` folder. <br>
@@ -31,11 +31,11 @@ The first script, '[crouton.conf](https://gist.github.com/DennisLfromGA/6443733)
 The second script, '[mnt-crouton.conf](https://gist.github.com/DennisLfromGA/11072037)', is only needed if you are using @drinkcat's 'separate-partition branch' to mount the CROUTON partition at ```/var/crouton```.
  - To obtain the file `crouton.conf`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6443733/raw/9d07763da70d219643a81240b47d7011c84460e2/crouton.conf" -o ~/Downloads/crouton.conf
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6443733/raw/crouton.conf" -o ~/Downloads/crouton.conf
 ```
  - To obtain the file `mnt-crouton.conf`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/11072037/raw/f001a0a61a3ee9218732ac4e81e53ec5c58541aa/mnt-crouton.conf" -o ~/Downloads/mnt-crouton.conf
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/11072037/raw/mnt-crouton.conf" -o ~/Downloads/mnt-crouton.conf
 ```
  - To place `crouton.conf` in `/etc/init/`, in a cros shell (crosh) do:
 ```
@@ -50,7 +50,7 @@ Next, you can place a file named '[crouton.init](https://gist.github.com/DennisL
 If, for some reason, you choose *not* to use the external control file '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)', then you may need to edit the CHROOT, START_DE, and possibly other variables in `/etc/init/crouton.conf` but this method is for *powerusers* only ;) and is *not* recommended.
  - You can roll your own or, for one with lots of examples, you can obtain the file `crouton.init`, in a cros shell (crosh) do:
 ```
-curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/aa1c92ebe77c3df4ca84/raw/86676d099f57a74525e92bd2785726f0aab92e1f/crouton.init" -o ~/Downloads/crouton.init
+curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/aa1c92ebe77c3df4ca84/raw/crouton.init" -o ~/Downloads/crouton.init
 ```
  - This file can stay in `~/Downloads` when using the default *starting point*.
  - You *can* place it in `/usr/local/`, for starting before logging in for example, in a cros shell (crosh) do:
