@@ -24,7 +24,7 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
  * [Crucial.sh](https://github.com/qrkourier/crouton-crucial/), a helpful wrapper that automates some of these tips
  * [[How To Install To External Drive]]: How To Install A Chroot to an SD or USB.
  * [[Shutting Down Safely]]: avoiding corruption.
-
+ * [[Access external drive from crouton]]: How to access your external media inside of crouton!
 ## Devices
 
 ### [[Chromebook Pixel]]
