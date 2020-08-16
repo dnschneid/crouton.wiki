@@ -12,3 +12,10 @@ This is gonna be very simple, so follow the steps **closely**
 6. Save and exit the file
 7. restart chroot
 8. enjoy
+
+
+
+---
+
+
+If the steps above do not work for you, Ask around, maybe an update has occured, and no one got to updating this page yet
