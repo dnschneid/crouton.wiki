@@ -23,7 +23,7 @@ The following trick will allow you to install bionic:
 
 3. Finally, finish your setup with something like,
 
-   `sudo crouton -r bionic -t x11,extension,keyboard -u`
+   `sudo crouton -n bionic -t x11,extension,keyboard -u`
 
    or whatever targets you wish to create, including desktops such as xfce and gnome. Once you get bionic installed, then it is up to you to tweak everything yourself to make it your own. The above trick is the culmination of many hours of testing to find the quickest, most efficient method of setting up bionic.
 
