@@ -1,6 +1,6 @@
 **NOTE:** this is just a workaround for the udev section of the wiki, udev is confusing.... 
 
-( reference to issue #4330 pertaining the issue of needing to use `sudo` when attempting to access/run contents on an external usb drive )
+( reference to issue [#4330](https://github.com/dnschneid/crouton/issues/4330) pertaining the issue of needing to use `sudo` when attempting to access/run contents on an external usb drive )
 
 This is gonna be very simple, so follow the steps **closely**
 
