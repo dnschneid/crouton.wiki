@@ -25,6 +25,8 @@ The following trick will allow you to install bionic:
 
    `sudo crouton -n bionic -t x11,xorg,extension,keyboard,xfce -u`
 
+***
+
 Note that bionic uses the new libinput instead of the older synaptics, which means you may need to edit 
 
 `/usr/share/X11/xorg.conf.d/40-libinput.conf`
