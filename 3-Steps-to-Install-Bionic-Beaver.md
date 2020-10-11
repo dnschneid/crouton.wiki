@@ -15,7 +15,7 @@ The following trick will allow you to install bionic:
 
    `sudo crouton -r bionic -t core,audio,cli-extra`
 
-2. Then, after creating the initial user and password, sudo enter-chroot and execute the following:
+2. Then, after creating the initial user and password, `sudo enter-chroot` and execute the following:
 
    `sudo apt-get install xterm xinit`
 
