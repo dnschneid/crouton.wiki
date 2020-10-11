@@ -1,5 +1,3 @@
-**Test**
-
 EDIT: This how-to has been updated to include more information and to be more helpful.
 
 ***
@@ -31,15 +29,15 @@ Note that bionic uses the new libinput instead of the older synaptics, which mea
 
 `/usr/share/X11/xorg.conf.d/40-libinput.conf`
 
-to get the touchpad to use tap-to-click. Edit the file so the touchpad section looks like this:
+to get the touchpad to use tap-to-click. Edit the file so the **touchpad** section looks like this:
 
     Section "InputClass"
-            Identifier "libinput **touchpad** catchall"
+            Identifier "libinput touchpad catchall"
             MatchIsTouchpad "on"
             MatchDevicePath "/dev/input/event*"
             Driver "libinput"
-            **Option "Tapping" "On"**
-            **Option "DisableWhileTyping" "On"**
+            Option "Tapping" "On"
+            Option "DisableWhileTyping" "On"
     EndSection
 
 Save the file, exit the chroot, and try again.
