@@ -1,3 +1,8 @@
+EDIT: This how-to has been updated to include more information and to be more helpful.
+
+***
+
+
 If you attempt to install bionic beaver, you find yourself in a catch-22 situation. For example, consider the command,
 
 `sudo crouton -r bionic -t xfce`
