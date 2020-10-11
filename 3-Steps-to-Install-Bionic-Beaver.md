@@ -2,7 +2,7 @@ If you attempt to install bionic beaver, you find yourself in a catch-22 situati
 
 `sudo crouton -r bionic -t xfce`
 
-In this case, the crouton setup script will fail prior to creating the primary user. You cannot enter the chroot manually to fix the error, because the primary user has not been setup. Re-running the script will not work either. All you can do is to delete the chroot and start over.
+In this case, the crouton setup script will fail prior to creating the primary user. You cannot enter the chroot manually to fix the error, because the primary user has not been setup. Re-running the script will not work either. All you can do is to delete the chroot and start over. The problem seems to be the fact that the package xserver-xorg-video-all never gets installed, perhaps due to some subtle dependency issue in running debootstrap. Since crouton seems to use the same "pattern" for various releases, this would not seem to be a problem with crouton.
 
 The following trick will allow you to install bionic:
 
@@ -14,7 +14,7 @@ The following trick will allow you to install bionic:
 
    `sudo apt-get install xterm xinit`
 
-   The preceding command will install a minimal X11 subsystem.
+   The preceding command will install a minimal X11 subsystem, including the package xserver-xorg-video-all.
 
 3. Finally, finish your setup with something like,
 
@@ -24,6 +24,11 @@ Note that bionic uses the new libinput instead of the older synaptics, which mea
 
 `/usr/share/X11/xorg.conf.d/40-libinput.conf`
 
-to get the touchpad to use tap-to-click. It not difficult, but it is not part of this tutorial. If I find an easy tutorial online, I'll post it here.
+to get the touchpad to use tap-to-click.
 
-NOTE: Consider install ubuntu focal. Even though it is not "officially" supported by crouton, in my testing it installs easily.
+Instead of editing the entire file, try this:
+
+`sudo makedir /etc/X11/xorg.conf.d`
+
+Now create the file /etc/X11/xorg.conf.d/01-touchpad:
+
