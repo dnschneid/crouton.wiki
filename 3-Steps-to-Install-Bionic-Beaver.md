@@ -1,4 +1,4 @@
-EDIT: This how-to has been updated to include more information and to be more helpful.
+EDIT: This how-to has been updated to include more information and to be more helpful. Why bother to upgrade? xenial used to have X-accel but seemingly no more, I have to use x11 in mplayer. But in bionic, I can use xv. You may wish to consider installing Ubuntu's latest LTS, focal. I'm currently using, it's great!
 
 ***
 
