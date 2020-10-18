@@ -29,12 +29,12 @@ sudo cp ~/Downloads/crouton.conf /etc/init/
 #### **Step 3.** 
 Next, you can place a file named '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)' in your ```~/Downloads``` folder or the chroot parent folder ( `/usr/local/` by default ) for external control.  
 If, for some reason, you choose *not* to use the external control file '[crouton.init](https://gist.github.com/DennisLfromGA/aa1c92ebe77c3df4ca84)', then you may need to edit the CHROOT, START_DE, and possibly other variables in `/etc/init/crouton.conf` but this method is for *powerusers* only ;) and is *not* recommended.
- - You can roll your own or, for one with lots of examples, you can obtain the file `crouton.init`, in a cros shell (crosh) do:
+ - You can roll your own or, for one with lots of examples, you can obtain the file `crouton.init`, in a CrOS shell (crosh) do:
 ```
 curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/aa1c92ebe77c3df4ca84/raw/crouton.init" -o ~/Downloads/crouton.init
 ```
  - This file can stay in `~/Downloads` when using the default *starting point*.
- - You *can* place it in `/usr/local/`, for starting before logging in for example, in a cros shell (crosh) do:
+ - You *can* place it in `/usr/local/`, for starting before logging in for example, in a CrOS shell (crosh) do:
 ```
 sudo cp ~/Downloads/crouton.init /usr/local/
 ```
@@ -102,6 +102,6 @@ Please make sure you adhere to the format currently used in the 'crouton.init' f
 
 ----------
 ## **Caveats to this approach:** <br>
-1. These changes need to be done *outside* your chroot in a cros shell (crosh). <br>
+1. These changes need to be done *outside* your chroot in a CrOS shell (crosh). <br>
 2. *Each time you get a new ChromeOS update*, you have to again remove rootfs verification and place a copy of the 'crouton.conf' and, optionally, the 'mnt-crouton.conf' file in ```/etc/init``` as shown in Step 1.<br>
 3. __This will *not* work on encrypted chroots since they require a password to be entered.__
