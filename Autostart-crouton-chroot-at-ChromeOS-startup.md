@@ -14,11 +14,11 @@ Now, make sure you **reboot** to put 'rootfs' in a read-write state.
 Next, you have to place a custom config script in the ```/etc/init``` folder. <br>
 This script, '[crouton.conf](https://gist.github.com/DennisLfromGA/6443733)', is the one that will kick-off a crouton chroot without having to open a shell manually at ChromeOS startup (ta-da!). <br>
 
- - To obtain the file `crouton.conf`, in a cros shell (crosh) do:
+ - To obtain the file `crouton.conf`, in a CrOS shell (crosh) do:
 ```
 curl -Lk --connect-timeout 60 -m 300 --retry 2 "https://gist.githubusercontent.com/DennisLfromGA/6443733/raw/crouton.conf" -o ~/Downloads/crouton.conf
 ```
- - To place `crouton.conf` in `/etc/init/`, in a cros shell (crosh) do:    
+ - To place `crouton.conf` in `/etc/init/`, in a CrOS shell (crosh) do:    
 ```
 sudo cp ~/Downloads/crouton.conf /etc/init/
 ```
