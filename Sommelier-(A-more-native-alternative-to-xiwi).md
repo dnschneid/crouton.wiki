@@ -46,6 +46,98 @@ It might be helpful to add that command to a bash file to run it quickly - for e
 ```sh
 alias sommelier='~/Downloads/sommelier/sommelier -X --x-display=:0 --no-exit-with-child /bin/sh -c "~/Downloads/sommelier/sommelierrc"'
 ```
+## Some scripts
+
+You can install the following script in `/usr/local/bin/runsommelier` *inside* the chroot to start `sommelier` and an application under it. Further applications can be started the same way with `runsommelier name_of_application`.
+```
+#!/bin/bash
+# Copyright (c) 2016 The crouton Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+export GDK_BACKEND=x11
+export CLUTTER_BACKEND=wayland
+export XDG_RUNTIME_DIR=/var/run/chrome
+export WAYLAND_DISPLAY=wayland-0
+export DISPLAY=:0
+export SCALE=1
+SOMMELIER_ACCELERATORS="Super_L,<Control>space,<Alt>space,<Alt>bracketleft,<Alt>bracketright,<Alt>minus,<Alt>equal"
+
+SOMM=$(pidof sommelier 2> /dev/null)
+if [ -z "$SOMM" ]; then
+  sommelier -X --x-display=$DISPLAY --scale=$SCALE \
+  --accelerators=${SOMMELIER_ACCELERATORS} --no-exit-with-child \
+  /bin/sh -c "/usr/local/etc/sommelierrc" > /tmp/sommelier.log 2>&1 &
+#  /bin/sh -c "/usr/local/etc/sommelierrc" &
+  sleep 3
+fi
+
+SOMM=$(pidof sommelier 2> /dev/null)
+if [ ! -z "$SOMM" ]; then
+  echo "sommelier process $SOMM is running"
+else
+  echo "sommelier failed to start"
+  exit 1
+fi
+
+if [ "$1" ]; then
+#    exec sommelier "$@" &
+    exec sommelier "$@" >> /tmp/sommelier.log 2>&1
+fi
+```
+Next, you can install the following script in `/usr/local/bin/startsommelier` under ChromeOS to replace `startxiwi` with `startsommelier`. So `startsommelier -b lxterminal` will pop-up a terminal.
+```
+#!/bin/sh -e
+# Copyright (c) 2016 The crouton Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+set -e
+
+APPLICATION="${0##*/}"
+ENTERCHROOT="$(dirname "$(readlink -f -- "$0")")/enter-chroot"
+OPTS_ENTER=''
+OPTS_SOMM=''
+
+USAGE="$APPLICATION [options] chroot_app [parameters]
+
+Wraps enter-chroot to launch a window in Chromium OS for any graphical application.
+Applications launched in this way show as independent windows.
+
+By default, it will use the primary user on the first sommelier-enabled chroot found and launch
+the chroot_app in a window.
+
+Options:
+$("$ENTERCHROOT" -h 2>&1 | grep -e ' -[bckntu]')
+
+You should be able to use normal keys inside the application. To use
+ChromeOS keys you may need to hit Search first.
+"
+
+while getopts 'bc:k:n:t:u:FTf' OPT; do
+    case "$OPT" in
+      b) OPTS_ENTER="$OPTS_ENTER -$OPT";;
+      c|k|n|t|u)
+         OPTARG="$(echo -n "$OPTARG" | sed -e "s/'/'\\\\\\''/g")"
+         OPTS_ENTER="$OPTS_ENTER -$OPT '$OPTARG'";;
+      f) OPTS_SOMM="$OPTS_SOMM -$OPT";;
+      \?) echo "$USAGE" 1>&2
+          exit 2;;
+    esac
+done
+shift "$((OPTIND-1))"
+
+if [ "$#" = "0" ]; then 
+    echo "$USAGE" 1>&2
+    exit 2
+fi
+
+#eval "exec sh -e \"\$ENTERCHROOT\" -t xiwi $OPTS_ENTER \
+#    exec xiwi $OPTS_SOMM \"\$@\""
+eval "exec sh -e \"\$ENTERCHROOT\" $OPTS_ENTER \
+    exec runsommelier \"\$@\""
+```
+
 # You're done!
 Now you can use sommelier to run most graphical programs!
 
