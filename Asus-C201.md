@@ -6,8 +6,8 @@ Additionally, this can be used as a jumping off point for improvements to the su
 
 The ASUS C201 does not work "out of the box" with versions of Ubuntu less than "trusty". To install run the following:
 
-`sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
-`sudo crouton -r trusty -t xfce`
+ - `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton` 
+ - `sudo crouton -r trusty -t xfce`
 
 And to start xfce:
 `sudo startxfce4`
