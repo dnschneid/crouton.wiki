@@ -37,7 +37,7 @@ Or follow these instructions in a crosh shell:
 --------
 After the upgrade, *whether it be by the graphical method or the command line*, **_it is important to make sure that crouton is updated_**:
 
-* `sudo sh ~/Downloads/crouton -n <chroot_name>`**`-u`**
+* `sudo crouton -n <chroot_name>`**`-u`**
 
 By default, the name of a chroot is its release name (e.g. a `precise` chroot's name is `precise`).  
 After an upgrade, you end up with a `xenial` chroot, whose name is `precise`.  Confusing? You can easily rename it with:
