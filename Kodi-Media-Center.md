@@ -24,12 +24,13 @@ I recommend making separate from other targets. `sudo sh ~/Downloads/crouton -t 
 
 ## Instructions for setting up on Samsung Chromebook XEC303C12.
 
-- Use sudo sh ~/Downloads/crouton -t kodi -n kodi like before
-- Use sudo enter-chroot 
-- Use sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose
-- then use exit
-- use sudo sh~/Downloads/crouton -t kodi,xorg,xiwi -n kodi u (this will update kodi).
-- use sudo startkodi (should work, not yet tested).
+- Use `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
+- Use `sudo crouton -t kodi -n kodi` like before
+- Use `sudo enter-chroot`
+- Use `sudo apt-get install xserver-xorg-core xserver-xorg-video-dummy xdiagnose`
+- then use `exit`
+- use `sudo crouton -t kodi,xorg,xiwi -n kodi u` (this will update kodi).
+- use `sudo startkodi` (should work, not yet tested).
 
 ## TODO
 - Fluff out info regarding Kodi uses
