@@ -3,21 +3,22 @@ For the dozens of us (dozens!) who still prefer Window Maker's fast, efficient, 
 # Using WMaker in crouton 
 The below assumes you've installed crouton (your chromebook is in developer mode and you've followed instructions to install crouton):
 
-1. Create a chroot with X11: 
+1. Install Crouton:
 `$ sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
+2. Create a chroot with X11: 
 `$ sudo crouton -r sid -t x11 ` 
 (add the `-e` flag for encryption)
-2. Enter the chroot:  
+3. Enter the chroot:  
 `$ sudo enter-chroot -n sid`
-3. Install wmaker:  
+4. Install wmaker:  
 `$ sudo apt-get install wmaker`
-4. Add `exec wmaker` to ~/.xinitrc:  
+5. Add `exec wmaker` to ~/.xinitrc:  
 `$ echo "exec wmaker" > ~/.xinitrc`
-5. Exit the chroot:
+6. Exit the chroot:
 `$exit`
-6. Launch wmaker directly from the crosh shell:  
+7. Launch wmaker directly from the crosh shell:  
 `$ sudo enter-chroot xinit`
-7. Create an alias for starting in wmaker:  
+8. Create an alias for starting in wmaker:  
 add `alias startwmaker='sudo enter-chroot -n sid xinit'` to your `/home/chronos/user/.bashrc` (chromeos)
 
 ### Helpful configurations
