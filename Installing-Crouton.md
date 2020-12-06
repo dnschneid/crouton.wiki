@@ -25,9 +25,9 @@ Install Crouton using this command
 
 I would reccomend running Ubuntu Unity, Gnome 3 and enlightenment using an Ubuntu Trusty Tahr release.
 
-    sudo sh ~/Downloads/crouton -t keyboard,extension,unity -r trusty -n unitytrusty
-    sudo sh ~/Downloads/crouton -t keyboard,extension,gnome -r trusty -n gnometrusty
-    sudo sh ~/Downloads/crouton -t keyboard,xiwi,e17 -r trusty -n enlightenment
+    sudo crouton -t keyboard,extension,unity -r trusty -n unitytrusty
+    sudo crouton -t keyboard,extension,gnome -r trusty -n gnometrusty
+    sudo crouton -t keyboard,xiwi,e17 -r trusty -n enlightenment
     
 After the instalation is complete you will set up your unix username and password for the chroot in the terminal.
 
