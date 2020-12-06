@@ -1,7 +1,7 @@
 ## awesome works fine in crouton (added a bash script for this: [[get-crouton-awesome.sh]]):
-* Install xorg: `sudo sh -e ./crouton -t xorg `
+* Install xorg: `sudo crouton -t xorg `
 
-    If there are existing target, then use update: `sudo sh -e ~/Downloads/crouton -u -t xorg`
+    If there are existing target, then use update: `sudo crouton -u -t xorg`
 
 * Enter the chroot: `sudo enter-chroot -n chrootname` (name is perhaps `precise`)
 * Install awesome: `sudo apt-get install awesome`
