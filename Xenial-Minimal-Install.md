@@ -1,12 +1,14 @@
-A. Create the ability to have a GUI
+A. Install Crouton
+`$ sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
 
-`sudo sh ~/Downloads/crouton -r xenial -t x11,keyboard,extension`
+B. Create the ability to have a GUI
+`sudo crouton -r xenial -t x11,keyboard,extension`
 
 (The above will take a little while)
 
 NOTE: xorg acceleration will not work in this setup method, so it's not included as a target above.
 
-B. When the above completes, enter your chroot
+C. When the above completes, enter your chroot
 
 `sudo enter-chroot`
 
@@ -16,13 +18,13 @@ Test the install with this command
 
 A small xterm window will open against a black background. Press ctrl-d to exit
 
-C. Install openbox
+D. Install openbox
 
 `sudo apt-get install openbox menu nano`
 
 (The above will take a little while)
 
-D. We need to create a few configuration files
+E. We need to create a few configuration files
 
 `nano .Xresources`
 
