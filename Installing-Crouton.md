@@ -19,6 +19,9 @@ Figure out what version of linux you want to run here https://github.com/dnschne
 Install the crouton extension in chromeos from here https://goo.gl/OVQOEt
 
 ## 3. Setup a chroot
+Install Crouton using this command
+
+    sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton
 
 I would reccomend running Ubuntu Unity, Gnome 3 and enlightenment using an Ubuntu Trusty Tahr release.
 
