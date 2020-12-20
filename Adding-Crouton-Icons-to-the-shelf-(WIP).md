@@ -6,7 +6,7 @@ Let's be admin, so sudo isn't nagging:
 `$ sudo su`
 
 First, port 80 needs to be open, install iptables to do so:
-`$ sudo apt-get install iptables -y`
+`# apt-get install iptables -y`
 
 To open the port every launch, use:
-`$ echo '/sbin/iptables -I INPUT -p tcp --dport 22 -j ACCEPT' >> /etc/rc.local`
+`# echo '/sbin/iptables -I INPUT -p tcp --dport 22 -j ACCEPT' >> /etc/rc.local`
