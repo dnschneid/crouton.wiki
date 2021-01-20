@@ -1,5 +1,5 @@
 # Basic Concepts
-`sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. Sadly it currently does not support GPU-acceleration. It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
+`sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. It even supports hardware acceleration on platforms with "xorg" target support! It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
 # Set up
 ### Download
 The first step in setting up sommelier is to download it. The version that works the best with crouton currently is the commit [1382ce084cc40790340d672e8b62ec47733cb860](https://chromium.googlesource.com/chromiumos/containers/sommelier/+/1382ce084cc40790340d672e8b62ec47733cb860). You can easily download it as a .tar.gz file [here](https://chromium.googlesource.com/chromiumos/containers/sommelier/+archive/1382ce084cc40790340d672e8b62ec47733cb860.tar.gz).
@@ -33,19 +33,42 @@ Then, in order to run sommelier as shown below, make the `sommelierrc` file exec
 ```sh
 chmod +x sommelierrc
 ```
+You can also install it:
+```sh
+sudo make install
+```
+
 Finally, to stop getting a warning when running sommelier (`_XSERVTransmkdir: Owner of /tmp/.X11-unix should be set to root`), change the owner of `/tmp/.X11-unix` to root:
 ```sh
 sudo chown root:root /tmp/.X11-unix
 ```
 ### Running sommelier
-To run sommelier, simply execute this command in sommelier's directory:
+For simple forwarding (no hardware acceleration), simply execute this command in sommelier's directory:
 ```sh
 ./sommelier -X --x-display=:0 --no-exit-with-child /bin/sh -c "./sommelierrc"
 ```
+
+
 It might be helpful to add that command to a bash file to run it quickly - for example, add the following line to the end of your `~/.bashrc` file (along with the exports listed above):
 ```sh
 alias sommelier='~/Downloads/sommelier/sommelier -X --x-display=:0 --no-exit-with-child /bin/sh -c "~/Downloads/sommelier/sommelierrc"'
 ```
+
+### Once again, with hardware acceleration
+Run this monster of a command for forwarding with hardware acceleration:
+```sh
+./sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland /bin/sh -c "./sommlierrc"
+```
+To run sommelier without sommelierrc:
+```sh
+sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland </path/to/binary>
+```
+It's recommended you put an alias in your `~/.bashrc` for quick execution:
+```sh
+alias sommelier="sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland"
+```
+Voilà! With that in your `~/.bashrc`, you can now do `sommelier <program>` and it will forward to ChromeOS with hardware acceleration.
+
 ## Some scripts
 
 You can install the following script in `/usr/local/bin/runsommelier` *inside* the chroot to start `sommelier` and an application under it. Further applications can be started the same way with `runsommelier name_of_application`.
