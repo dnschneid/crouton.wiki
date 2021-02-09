@@ -1,6 +1,6 @@
-## You can use an [extension](https://github.com/supechicken/ChromeOS-AutoStart) to do it without remounting the root filesystem now 🎉
+### You can use an [extension](https://github.com/supechicken/ChromeOS-AutoStart) to do it without remounting the root filesystem now 🎉
 
-## Here is the original text
+### Here is the original text
 
 ### Method and scripts to invoke a crouton chroot session at ChromeOS startup.
 
