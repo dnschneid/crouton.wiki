@@ -8,4 +8,6 @@ Personally, I keep an alias inside .bashrc to handle this for me:
 
 `alias remount="sudo mount -o remount,symfollow /media/removable/MyStuff/"`
 
+Then, upon each bootup, I go to shell and enter the command, `remount`
+
 I hope this helps.
