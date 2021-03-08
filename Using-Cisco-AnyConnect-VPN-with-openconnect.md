@@ -38,7 +38,10 @@ The solution is to enter the following commands before openvpn:
 
 ```
 sudo stop shill
+# On older versions of ChromeOS; check /etc/init/shill.conf
 sudo start shill BLACKLISTED_DEVICES="tun0,br0"
+# On newer versions
+sudo start shill BLOCKED_DEVICES="tun0,br0"
 ```
 the BLACKLISTED_DEVICES tells shill to ignore the "tun0" device (and "br0" for android apps).
 
