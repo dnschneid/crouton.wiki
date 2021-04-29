@@ -34,9 +34,34 @@ No tools are installed by default to save space.  You can easily install anythin
 
 `sudo apt-get install nikto`
 
-If you have enough space, you can install the Kali metapackage:
+If you have enough space, you can install one of this Kali metapackages:
 
-`sudo apt-get install kali-linux-full`
+```
+kali-linux-arm/kali-rolling
+  Kali Linux ARM system
+
+kali-linux-core/kali-rolling
+  Kali Linux base system
+
+kali-linux-default/kali-rolling
+  Kali Linux default system
+
+kali-linux-everything/kali-rolling
+  Everything in Kali Linux
+
+kali-linux-headless/kali-rolling
+  Kali Linux default headless system
+
+kali-linux-large/kali-rolling
+  Kali Linux large system
+
+kali-linux-nethunter/kali-rolling
+  Kali Linux NetHunter tools
+```
+
+For example: 
+
+`sudo apt-get install kali-linux-default`
 
 If you are having issues, try harder, it's the hacker way.  If that doesn't work, use ubuntu.  ;)
 
