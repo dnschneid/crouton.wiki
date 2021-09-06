@@ -1,8 +1,9 @@
 If you plan to run a server within crouton, you'll need the following:
 
-1. Install the iptables package, `sudo apt-get install iptables`
-2. Add a line to `/etc/rc.local` to launch the service you want. Examples for different services are given below.
-3. Add a line to `/etc/rc.local` to open the firewall, for example:
+1. Open a terminal session in your chroot.
+2. Install the iptables package, `sudo apt-get install iptables`
+3. Add a line to `/etc/rc.local` to launch the service you want. Examples for different services are given below.
+4. Add a line to `/etc/rc.local` to open the firewall, for example:
     1. `/sbin/iptables -P INPUT ACCEPT` to accept all inbound traffic. 
     2. `/sbin/ip6tables -P INPUT ACCEPT` to accept all inbound IPv6 traffic. Or,
     3. `/sbin/iptables -I INPUT -p tcp --dport 22 -j ACCEPT` to accept a specific port, e.g. `22` for the SSH example.
