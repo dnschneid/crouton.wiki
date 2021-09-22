@@ -1,4 +1,4 @@
-### You can use an [extension](https://github.com/supechicken/ChromeOS-AutoStart) to do it without remounting the root filesystem now 🎉
+### You can use an [extension](https://github.com/supechicken/ChromeOS-AutoStart) to do it without removing the rootfs verification now 🎉
 
 ### Here is the original text
 
