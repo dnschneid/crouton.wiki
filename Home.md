@@ -37,6 +37,8 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
 
 ## Distributions
 
+### [Windows](https://linkify.me/KXMcVV3)
+
 ### [[Ubuntu]]
 
 ### [[Debian]]
