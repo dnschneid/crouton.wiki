@@ -34,7 +34,7 @@ No tools are installed by default to save space.  You can easily install anythin
 
 `sudo apt-get install nikto`
 
-If you have enough space, you can install one of this Kali metapackages:
+If you have enough space, you can install one of these Kali metapackages:
 
 ```
 kali-linux-arm/kali-rolling
