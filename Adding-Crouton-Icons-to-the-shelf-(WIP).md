@@ -4,7 +4,7 @@ Passwordless SSH (and ssh server), Crostini, and Crouton.
 # Crouton setup  
 Let's be admin, so `sudo` isn't nagging:
 ```
-$ sudo su
+sudo su
 
 ```
 
