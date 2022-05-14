@@ -9,7 +9,10 @@ sudo su
 ```
 
 First, port 80 needs to be open, install iptables to do so:
-`# apt-get install iptables -y`
+```
+apt-get install iptables -y
+
+```
 
 To open the port every launch, use:
 ```
