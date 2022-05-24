@@ -9,7 +9,7 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
 # Usage Tips & Tricks
 
  * [[Backups]]: How to safely back up and restore your chroots.
- * [[Security]]: A bit about crouton security and why you should enable encryption.
+ * [[Security]]: A bit about `crouton` security and why you should enable encryption.
  * [[Keyboard]]: How to install Chromebook keyboard layout, add custom key bindings, etc.
  * [[Languages]]: How to change your language
  * [[udev|udev: manage inserted devices]]: manage inserted devices
@@ -19,12 +19,12 @@ Feel free to add your tips and tricks to the wiki.  Do test any commands and scr
     * Install ['Keep Awake' plugin](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb) within ChromeOS and activate when needed.
     * Disable idle or lid close suspend with [[power manager overrides|Power manager overrides]]
  * [[Autostart Chroot|Autostart crouton chroot at ChromeOS startup]]: Start a crouton chroot automatically when ChromeOS starts.
- * [[Audio]]: Some notes about audio in crouton, and how it (literally) plays with Chromium OS.
+ * [[Audio]]: Some notes about audio in crouton, and how it (literally) plays with Chrome OS.
  * [[Sharing-files-and-folders]]: Edit `/etc/crouton/shares` to share things with ChromeOS.
  * [Crucial.sh](https://github.com/qrkourier/crouton-crucial/), a helpful wrapper that automates some of these tips
  * [[How To Install To External Drive]]: How To Install A Chroot to an SD or USB.
  * [[Shutting Down Safely]]: avoiding corruption.
- * [[Access external drive from crouton]]: How to access your external media inside of crouton!
+ * [[Access external drive from crouton]]: How to access your external media inside of `crouton`!
 ## Devices
 
 ### [[Chromebook Pixel]]
