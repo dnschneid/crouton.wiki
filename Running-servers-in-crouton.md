@@ -31,7 +31,7 @@ sudo service ssh start
 ```
 Check status with `sudo service ssh `.
 
-Commands that use `systemctl` (from systemd) do *not* work in a chroot and therefore do not work in Crouton. 
+Commands that use `systemctl` (from systemd) instead of `service` do *not* work in a chroot and therefore do not work in Crouton. 
 
 # avahi and mDNS
 1. Install the avahi-daemon, avahi-utils and libnss-mdns packages, `sudo apt-get install avahi-daemon avahi-utils libnss-mdns`
