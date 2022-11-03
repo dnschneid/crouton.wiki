@@ -23,12 +23,15 @@ mkdir -p -m0755 /var/run/sshd
 ```
 iptables-legacy -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
 ```
-(don't use `iptables-legacy` because it's broken in Debian 11 or it has troubles running in a chroot)
+Don't use `iptables-nft` because it's broken in Debian 11 or it has troubles running in a chroot. And nowadays we don't know if the command `iptables` is a symlink to `iptables-nft` or `iptables-lecacy` so don't use that either. 
+
 Then start the ssh server daemon like this:
 ```
+sudo service ssh start
 ```
+Check status with `sudo service ssh `.
 
-Commands that use `systemctl' (from systemd) do not work in a chroot and therefore do not work in Crouton. 
+Commands that use `systemctl' (from systemd) do *not* work in a chroot and therefore do not work in Crouton. 
 
 # avahi and mDNS
 1. Install the avahi-daemon, avahi-utils and libnss-mdns packages, `sudo apt-get install avahi-daemon avahi-utils libnss-mdns`
