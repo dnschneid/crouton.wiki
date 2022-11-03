@@ -24,7 +24,7 @@ Make sure you've stopped CRAS, or else it will hold on to your audio device. In 
 
 [addendum 2022] The utility `initctl` is from Upstart which has been deprecated since approx. 2015. If it still works in a ChomeOS crosh shell is unknown at the moment (2022). It's not absolutely necessary to stop cras to use jack.
 
-Remark: commands that use `systemctl` (from _systemd_) instead of `service` do *not* work in a chroot and therefore do not work in Crouton. Most Debian/Ubuntu distro's use _systemd_ nowadays. Ubuntu switched from _upstart_ to _systemd_ in 2015.
+Remark: commands that use `systemctl` (from _systemd_) instead of `service` do **not** work in a chroot and therefore do not work in Crouton. Most Debian/Ubuntu distro's use _systemd_ nowadays. Ubuntu switched from _upstart_ to _systemd_ in 2015.
 
 ### Configure ALSA
 
