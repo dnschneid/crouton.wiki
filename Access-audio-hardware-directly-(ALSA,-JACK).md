@@ -11,7 +11,7 @@ On your chroot, add yourself to the `hwaudio` group.
 ```
 sudo usermod -a -G hwaudio "$USER"
 ```
-Log out and log back in.
+Log out and log back in and restart your Chromebook.
 
 Test:
 ```
@@ -20,7 +20,7 @@ slee2 hwaudio video sudo plugdev audio input
 ```
 ### Stop CRAS
 
-Make sure you've stopped CRAS, or else it will hold on to your audio device. In either ChromeOS or your chroot, run `sudo initctl stop cras`
+Make sure you've stopped CRAS, or else it will hold on to your audio device. In a ChromeOS crosh shell (not your chroot) run `sudo initctl stop cras`. The utility  `initctl` is from Upstart which has been deprecated since approx. 2015. If it still works in a ChomeOS crosh shell is unknown at the moment (2022). It's not absolutely necessary to stop cras to use jack.
 
 ### Configure ALSA
 
@@ -76,6 +76,15 @@ sudo apt-get install jackd1
 You may need to remove jackd2.
 
 A prompt may pop up to enable realtime process priorities. Enter yes.
+
+[addendum 2022] You do not necessarily have to use "jack to cras". Determine the number of your audio device with:
+```
+cat /proc/asound/card
+```
+If the number of your audio device is 2 then start jack:
+```
+jackd -d alsa --device hw:2
+```
 
 ## JACK TO CRAS (easiest setup)
 
