@@ -19,6 +19,17 @@ On Jessie and Sid only the iptables rule is needed. `sudo system ssh start` will
 mkdir -p -m0755 /var/run/sshd
 /usr/sbin/sshd
 ```
+[update] In Debian 11 Bullseye install the usual ssh stuff via your package manager and open port 22 like this:
+```
+iptables-legacy -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+```
+(don't use `iptables-legacy` because it's broken in Debian 11 or it has troubles running in a chroot)
+Then start the ssh server daemon like this:
+```
+```
+
+Commands that use `systemctl' (from systemd) do not work in a chroot and therefore do not work in Crouton. 
+
 # avahi and mDNS
 1. Install the avahi-daemon, avahi-utils and libnss-mdns packages, `sudo apt-get install avahi-daemon avahi-utils libnss-mdns`
 2. In the /etc/avahi/avahi-daemon.conf file, uncomment the `#host-name=foo` record and set the host-name you desire, for example `hostname=mychromebook`.
