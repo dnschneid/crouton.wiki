@@ -20,7 +20,7 @@ slee2 hwaudio video sudo plugdev audio input
 ```
 ### Stop CRAS
 
-Make sure you've stopped CRAS, or else it will hold on to your audio device. In a ChromeOS crosh shell (not your chroot) run `sudo initctl stop cras`. The utility  `initctl` is from Upstart which has been deprecated since approx. 2015. If it still works in a ChomeOS crosh shell is unknown at the moment (2022). It's not absolutely necessary to stop cras to use jack.
+Make sure you've stopped CRAS, or else it will hold on to your audio device. In a ChromeOS crosh shell (not your chroot) run `sudo initctl stop cras`. [addendum 2022] The utility `initctl` is from Upstart which has been deprecated since approx. 2015. If it still works in a ChomeOS crosh shell is unknown at the moment (2022). It's not absolutely necessary to stop cras to use jack.
 
 ### Configure ALSA
 
