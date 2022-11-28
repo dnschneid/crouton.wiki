@@ -8,6 +8,9 @@ This is gonna be very simple, so follow the steps **closely**
 2. login to root on your chroot
 3. Open `/etc/rc.local`
 4. append the following lines per External Device you wish to make accessible: ``sudo chown -R CHROOT_USERNAME:root /media/removable/Drive_Name``
+
+Edit: You do not need sudo in the rc.local file, it's already running as root
+
 5. At the end of the file, be sure that the line ``exit 0`` is still existing, if it is not, add it now.
 6. Save and exit the file
 7. restart chroot
