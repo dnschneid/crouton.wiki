@@ -1,3 +1,9 @@
+Edit: Very interesting and useful post. I was able to use the iptables command to turn my Chromebook into a media server. However, the below is very misleading. It is unnecessary to open a port in your chroot, as it is already wide open, unless you installed a firewall package after setting up your chroot. Most Linux installs, like Debian or Ubuntu, do not install a firewall, and you can immediately setup a server which will be accessible from other devices in your network, without using iptables.
+
+Your Chromebook, however, is very secure. If you're running a server in your chroot, no other devices on the network will be able to connect to it, because it is shielded by ChromeOS. The trick is, you have to open a port on your Chromebook itself, the the server will be accessible!
+
+So, from the shell, enter the command, `sudo /sbin/iptables -P INPUT ACCEPT`, which will accept all incoming connections. Or use the more restrictive, `sudo /sbin/iptables -I INPUT -p tcp --dport 22 -j ACCEPT` , which, in this example, only allows port 22, which is ssh.
+
 If you plan to run a server within crouton, you'll need the following:
 
 1. Open a terminal session in your chroot.
