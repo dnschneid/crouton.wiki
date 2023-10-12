@@ -9,7 +9,7 @@ Switch to VT-2 (Ctrl-Alt-F2) and login as chronos.
 5. After providing your user name and password, enter your chroot: `sudo enter-chroot`
 6. Install ssh: `sudo apt install ssh`, then `sudo /etc/init.d/ssh start`.
 7. Remain in your chroot, and switch over to the crosh shell with Ctrl-Alt-F1, Ctrl-Alt-T, and type shell.
-8. Type `ssh foo localhost` (foo is your username).
+8. Type `ssh foo@localhost` (foo is your username).
 9. Open a terminal and type `startxfce4`.
 10. Do first time things, etc.
 
