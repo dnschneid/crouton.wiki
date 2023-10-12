@@ -1,4 +1,4 @@
-All sudo commands must be executed from VT-2 (Frecon). But Frecon doesn't support an Xsession, so you have to ssh into your chroot from the crosh shell, then start an Xsession from inside your chroot. That is, all _host_ startup commands, except for startcli, are no longer usable. In this tutorial, In specify the xfce desktop. You can also try gnome, but I would leave the others alone. I specify the focal release, but you can also try bullseye. It is understood that all commands are executed by pressing the Enter key.
+All sudo commands must be executed from VT-2 (Frecon). But Frecon doesn't support an Xsession, so you have to ssh into your chroot from the crosh shell, then start an Xsession from inside your chroot. That is, all _host_ startup commands, except for startcli, are no longer supported. In this tutorial, I specify the xfce desktop. You can also try gnome, but I would leave the others alone. I also specify the focal release, but you can also try bullseye. It is understood that all commands are executed by pressing the Enter key.
 
 Switch to VT-2 (Ctrl-Alt-F2) and login as chronos.
 
