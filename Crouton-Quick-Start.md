@@ -20,3 +20,9 @@ To get out of everything, exit the desktop from the taskbar menu, then press Ctr
 To terminate the chroot, use `sudo unmount-chroot focal -f -y`
 
 If you wish, you can use xenial instead of focal, but I recommend the latter. Even though it's not officially supported, it works really well: it's what I'm using currently.
+
+One more thing: After installing the secure shell extension from the webstore (search ssh, be sure to install the one by Google), you can go right into the omni bar and type
+
+`ssh foo@localhost`
+
+The first time, it will ask if you want to capture the password. From then on, just ssh from the omni bar and enter your password. The crosh shell is not even needed!
