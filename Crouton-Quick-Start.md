@@ -7,7 +7,7 @@ Switch to VT-2 (Ctrl-Alt-F2) and login as chronos.
 3. Install the crouton extension from [Crouton Extension](https://goo.gl/OVQOEt)
 4. Install xfce: `sudo CROUTON_BRANCH=silence crouton -r focal -t core,audio,cli-extra,x11,gtk-extra,xorg,keyboard,extension,xfce`
 5. After providing your user name and password, enter your chroot: `sudo enter-chroot`
-6. Install ssh: `sudo apt install ssh`, then `sudo /etc/init.d/ssh start`.
+6. Install and run ssh: `sudo apt install ssh`, then `sudo /etc/init.d/ssh start`.
 7. Remain in your chroot, and switch over to the crosh shell with Ctrl-Alt-F1, Ctrl-Alt-T, and type shell.
 8. Type `ssh foo@localhost` (foo is your username).
 9. Open a terminal and type `startxfce4`.
