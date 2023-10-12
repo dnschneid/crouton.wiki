@@ -17,6 +17,6 @@ To get out of everything, exit the desktop from the taskbar menu, then press Ctr
 
 `sudo enter-chroot -b sleep inf`
 
-To terminate the chroot, use `<sudo unmount-chroot focal -f -y`
+To terminate the chroot, use `sudo unmount-chroot focal -f -y`
 
 If you wish, you can use xenial instead of focal, but I recommend the latter. Even though it's not officially supported, it works really well: it's what I'm using currently.
