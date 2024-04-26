@@ -11,11 +11,11 @@ Copy the above commands into the space below # Put your fun stuff here.
 
 Log out of the crosh shell with ctrl-d. Type "shell" and press Enter. Now zoom over to VT-2 (Ctrl-Alt-F2) and login as chronos. Start typing the command ChromebrewInstall. After the first 3 or 4 characters, you can press tab to autocomplete. Press Enter to activate the install: it takes about 10-15 minutes depending on your Internet connection.
 
-After Chromebrew install completes, log out of VT-2 with Ctrl-D.
+After Chromebrew install completes, log out of VT-2 with Ctrl-d.
 
 Now, at the crosh shell, type the command, `crew install crew_sudo`
 
-After crew_sudo installs, flip back over to VT-2 and login as chronos. This will autostart the daemon which allows you to use sudo in the crosh shell.
+After crew_sudo installs, flip back over to VT-2 and login as chronos. This will autostart the daemon which allows you to use sudo in the crosh shell. Every time you boot up, you need to login as chronos in VT-2 to autostart the daemon. Then you can flip back to the main screen with Ctrl-Alt-F1.
 
 The aliases include commands to help you install and use crouton. The Crouton command takes care of installing only the silence branch of any chroot. The Crouton command can be used just like the original crouton command, only you don't have to use "sudo" because it's included.
 
