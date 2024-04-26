@@ -1,0 +1,24 @@
+Copy and paste these aliases into ~/.bashrc:
+
+    alias InstallCrouton="sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton"
+    alias Crouton="sudo CROUTON_BRANCH=silence /usr/local/bin/crouton"
+    alias ChromebrewInstall="bash <(curl -L git.io/vddgY) && . /.bashrc"
+    alias LegacyBoot="cd; curl -LO mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh"
+
+The .bashrc file can be edited with `vi ~/.bashrc` in the crosh shell.
+
+Copy the above commands into the space below # Put your fun stuff here.
+
+Log out of the crosh shell with ctrl-d. Type "shell" and press Enter. Now zoom over to VT-2 (Ctrl-Alt-F2) and login as chronos. Start typing the command ChromebrewInstall. After the first 3 or 4 characters, you can press tab to autocomplete. Press Enter to activate the install: it takes about 10-15 minutes depending on your Internet connection.
+
+After Chromebrew install completes, log out of VT-2 with Ctrl-D.
+
+Now, at the crosh shell, type the command, `crew install crew_sudo`
+
+After crew_sudo installs, flip back over to VT-2 and login as chronos. This will autostart the daemon which allows you to use sudo in the crosh shell.
+
+The aliases include commands to help you install and use crouton. The Crouton command takes care of installing only the silence branch of any chroot. The Crouton command can be used just like the original crouton command, only you don't have to use "sudo" because it's included.
+
+For example: `Crouton -t xfce` will install the xfce4 desktop using the xenial release. When the downloads complete, you can run the desktop with `sudo startxfce4`
+
+The LegacyBoot command is an extra bonus command. It configures your Chromebook to be able to boot off a USB stick, for example, for installing a standard Linux distro to a USB stick, or even the built-in SSD of the Chromebook.
