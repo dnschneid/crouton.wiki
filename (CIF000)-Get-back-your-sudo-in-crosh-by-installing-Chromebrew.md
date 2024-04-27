@@ -5,6 +5,8 @@ First, backup anything you want to keep. And before continuing on this journey, 
 Next, prepare the local data are for Chromebrew, with `sudo rm -r /usr/local/*` (if you don't do this, Chromebrew will ask you).
 
 **Install Chromebrew**
+
+
 Copy and paste these aliases into ~/.bashrc:
 
     alias InstallCrouton="sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton"
