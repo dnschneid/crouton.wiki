@@ -1,3 +1,9 @@
+**Preliminaries**
+
+First, backup anything you want to keep. And before continuing on this journey, hop over to VT-2, login as chronos, and clean up any corrupted chroots, or any which didn't install properly, with `sudo delete-chroot -a`
+
+Next, prepare the local data are for Chromebrew, with `sudo rm -r /usr/local/*` (if you don't do this, Chromebrew will ask you).
+
 Copy and paste these aliases into ~/.bashrc:
 
     alias InstallCrouton="sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton"
