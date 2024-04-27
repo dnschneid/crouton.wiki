@@ -32,3 +32,5 @@ The aliases include commands to help you install and use crouton:
 For example: `Crouton -t xfce` will install the xfce4 desktop using the xenial release. When the downloads complete, you can run the desktop with `sudo startxfce4`
 
 *The LegacyBoot command is an extra bonus command. It configures your Chromebook to be able to boot off a USB stick, for example, for installing a standard Linux distro to a USB stick, or even the built-in SSD of the Chromebook.
+
+None of the commands require you to type "sudo", as the sudo is built-in to the commands.
