@@ -64,7 +64,7 @@ One may need to repeat the above steps a number of times, each time increasing t
 
 Because we're not building the latest version of the source in the git repository, building a package from an older version will result in a package and installed version appended with "-dirty".  This can cause problems when building the Virtualbox modules later.  The simplest way to prevent this is to make a quick edit to script scripts/setlocalversion.  Search for text "-dirty" and remark out the "case" and "if" structures that append the text "-dirty".
 
-Before we start building we need to setup our kernel config. More info can be found [on the chromium dev pages](http://dev.chromium.org/chromium-os/how-tos-and-troubleshooting/kernel-configuration)
+Before we start building we need to setup our kernel config. More info can be found [on the chromium dev pages](https://www.chromium.org/chromium-os/developer-library/guides/kernel/kernel-configuration)
 
 First I had to run with -Werror, because I got one small problem when building some wifi module. This could be a problem with the gcc compiler I used.  
 Just use your favorite text editor and edit "chromeos/config/base.config" in the kernel dir.
