@@ -49,7 +49,7 @@ Personally, I recommend installing the Crouton extension, found at [crouton exte
 
 `MkWrSec`
 
-The command stands for, "Make executable the security folder". Every time you reboot, you need to open the crosh shell, and execute this command. Otherwise, you will not be able to install or launch as desktop. At least, you don't have to type the entire command line. The command creates no output. As long as you execute the command, you'll be able to use crouton.
+The command stands for, "Make executable the security folder". Every time you reboot, you need to open the crosh shell, and execute this command. Otherwise, you will not be able to install or launch a desktop. At least, you don't have to type the entire command line. The command creates no output. As long as you execute the command, you'll be able to use crouton.
 
 Finally, we will use the redefined Crouton command, NewCrouton. What the command does, is finesse the audio problem which arose when we lost the Makefile which was used to compile cras. Here is what I do:
 
