@@ -57,13 +57,13 @@ Finally, we will use the redefined Crouton command, NewCrouton. What the command
 
 Note: it is **not** necessary to use sudo above, as the sudo command is built-in to the alias definition.
 
-When the install completes, type in your username as password.
+When the install completes, type in your username and password.
 
 Note: you will see a message, "This is an unsupported release..." yada yada yada. No problem, focal works great in my experience! However, if you're not feeling very brave, you can use xenial. It's out of date, but still works.
 
 **Drum roll**: It's time for the big moment. In the crosh shell, type in
 
-`sudo startxfce4`
+`sudo startxfce4` and press Enter.
 
 And you should now be in the first time setup for XFCE. If you wish to fork the command into the background, use
 
@@ -89,7 +89,7 @@ Note that foo is your username. Then, you need to create a sound configuration f
 
 The name of the file must be .asoundrc
 
-So after using the command, inside your chroot, `sudo apt install nano`, you can go
+So after using this command, inside your chroot, `sudo apt install nano`, you can go
 
 `nano .asoundrc`
 
@@ -97,4 +97,4 @@ and paste the above lines into the file and save it.
 
 Next, install alsa-utils with `sudo apt install alsa-utils`
 
-Finally, you can tweak the volume settings with alsamixer. Note that you will need to plug the audio cable into the USB audio adapter, not your Chromebook. Sorry, but bluetooth is not possible with the cras.
+Finally, you can tweak the volume settings with alsamixer. Note that you will need to plug the audio cable into the USB audio adapter, not your Chromebook. Sorry, but bluetooth is not possible without the cras.
