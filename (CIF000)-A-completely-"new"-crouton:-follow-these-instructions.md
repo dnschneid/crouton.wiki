@@ -45,7 +45,7 @@ Download the crouton script by going to [Crouton at GitHub](https://github.com/d
 
 Personally, I recommend installing the Crouton extension, found at [crouton extension](https://goo.gl/OVQOEt)
 
-**Install a Linux desktop**: First, we need to make the security folder executable, thanks to a recent update by the ChromeOS devs. Type this command, and press Enter:
+**Install a Linux desktop**: First, we need to make the security folder writable, thanks to a recent update by the ChromeOS devs. Type this command, and press Enter:
 
 `MkWrSec`
 
