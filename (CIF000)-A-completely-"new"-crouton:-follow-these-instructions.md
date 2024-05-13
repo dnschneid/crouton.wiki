@@ -33,9 +33,9 @@ Now jump back to the crosh shell with ctrl-alt-f1. At the command line, install 
 
 `crew install crew_sudo`
 
-After the package is installed, flip back over to VT-2, and login as chronos. You will see that a daemon is automatically launched: this daemon allow you to use sudo in the crosh. Now you can log out of VT-2 for now!
+After the package is installed, flip back over to VT-2, and login as chronos. You will see that a daemon is automatically launched: this daemon allow you to use sudo in the crosh. You can log out of VT-2 for now!
 
-Every time you reboot, you need to visit VT-2 and log in as chronos in order to auto-launch the daemon, then logout with ctrl-d. Otherwise, now you'll be spending most of your time in the crosh shell. Remember, the crosh shell is accessed with ctrl-alt-t and typing shell and pressing Enter.
+Every time you reboot, you need to visit VT-2 and log in as chronos in order to auto-launch the daemon, then logout with ctrl-d. From now on, you'll be spending most of your time in the crosh shell. Remember, the crosh shell is accessed with ctrl-alt-t and typing shell and pressing Enter.
 
 **Start using Crouton**
 
@@ -75,7 +75,9 @@ instead, but the first time, you may wish to go "straight" so as to see any erro
 
 `sudo adduser foo hwaudio`
 
-Note that foo is your username. Then, you need to create a sound configuration file. If you're using the Sabrent audio adapter, the config looks like this:
+(To update your settings, you need to logout of your chroot and log back in.)
+
+Note that foo is your username. Then, you need to create a sound configuration file. If you're using the Sabrent audio adapter, or similar, the config looks like this:
 
     pcm.!default {
         type hw
