@@ -71,6 +71,17 @@ And you should now be in the first time setup for XFCE. If you wish to fork the 
 
 instead, but the first time, you may wish to go "straight" so as to see any error messages. When using crouton nowadays, you will _always_ receive a security warning, but there is not a fix for it, and it doesn't seem to hurt anything.
 
+**Automating nearly everything**: Instead of having to execute the MkWrSec alias every time you reboot, you can also include the command in your .bashrc as
+
+`sudo mount -o remount,rw /sys/kernel/security/`
+
+so that every time you open the crosh shell, the command gets executed. So the order of operations would be:
+
+1. Log into your Google account
+2. Jump over to VT-2 and login as chronos, which starts the crew_sudo daemon
+3. Open a crosh shell with ctrl-alt-t, type shell (or up arrow), and enter
+4. Start your desktop, e.g., sudo startxfce4 -b 
+
 **How do I get sound**: For advanced users, if you want sound, you need to purchase a USB audio adapter from Amazon or somewhere else for about $10. Once the device is installed, inside your chroot you need to take the following actions:
 
 `sudo adduser foo hwaudio`
