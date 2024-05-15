@@ -78,9 +78,9 @@ instead, but the first time, you may wish to go "straight" so as to see any erro
 so that every time you open the crosh shell, the command gets executed. So the order of operations would be:
 
 1. Log into your Google account
-2. Jump over to VT-2 and login as chronos, which starts the crew_sudo daemon
-3. Open a crosh shell with ctrl-alt-t, type shell (or up arrow), and enter
-4. Start your desktop, e.g., sudo startxfce4 -b 
+2. Jump over to VT-2 and login as chronos, which starts the crew_sudo daemon (after which you can safely logout and jump back to ChromeOS with ctrl-alt-f1)
+3. Open a crosh shell with ctrl-alt-t, type shell (or up arrow), and press Enter
+4. Start your desktop, e.g., `sudo startxfce4 -b`
 
 **How do I get sound**: For advanced users, if you want sound, you need to purchase a USB audio adapter from Amazon or somewhere else for about $10. Once the device is installed, inside your chroot you need to take the following actions:
 
