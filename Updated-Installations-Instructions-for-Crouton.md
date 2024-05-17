@@ -2,7 +2,7 @@ The sudo command can no longer be executed in the crosh shell. It is now necessa
 
 1. Make crouton executable: `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
 2. Make the security folder writable: `sudo mount -o remount,rw /sys/kernel/security/` (This must be done after each reboot)
-3. Install some distro, for example: `sudo crouton -r xenial -t xfce`
+3. Install some distro, for example: `sudo CROUTON_BRANCH=silence crouton -r xenial -t xfce` (the silence branch must always be used, as we lost the ability to compile cras)
 4. Login to your chroot: `sudo enter-chroot`
 5. One-time install: `sudo apt install ssh`
 6. Launch ssh: `sudo /etc/init.d/ssh start` (This must be done each time you enter your chroot after logging out)
