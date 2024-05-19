@@ -11,4 +11,4 @@ The sudo command can no longer be executed in the crosh shell. It is now necessa
 9. Launch your desktop, for example: `sudo startxfce4`
 10. To exit your chroot, use your desktop menu, which brings you back to the crosh shell, then press ctrl-d. Finally, flip back over to VT-2 and press ctrl-d again.
 
-A few of these steps can be automated by creating entries in your .bashrc. However, the above will get you started.
+A few of these steps can be shortened or automated with tweaks to your chroot or .bashrc file, but the above, hopefully, we get you through the day.
