@@ -17,4 +17,4 @@ A few of these steps can be simplified or automated with tweaks to your chroot o
 
 For a completely different approach (experimental), please see the following:
 
-[Installing Crouton on a Modern Chromebook](https://github.com/dnschneid/crouton/wiki/(CIF000)-crouton-on-modern-Chromium-OS)
+[Installing Crouton on a Modern Chromebook](https://github.com/dnschneid/crouton/wiki/(CIF000)-Installing-Crouton-on-a-Modern-Chromebook)
