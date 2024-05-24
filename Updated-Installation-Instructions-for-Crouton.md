@@ -11,4 +11,10 @@ The sudo command can no longer be executed in the crosh shell. It is now necessa
 9. Launch your desktop, for example: `sudo startxfce4`
 10. To exit your chroot, use your desktop menu, which brings you back to the crosh shell, then press ctrl-d. Finally, flip back over to VT-2 and press ctrl-d again.
 
-A few of these steps can be shortened or automated with tweaks to your chroot or .bashrc file, but the above, hopefully, we get you through the day.
+A few of these steps can be simplified or automated with tweaks to your chroot or .bashrc file, but the above, hopefully, we get you through the day.
+
+---
+
+For a completely different approach (experimental), please see the following:
+
+[Installing Crouton on a Modern Chromebook](https://github.com/dnschneid/crouton/wiki/(CIF000)-crouton-on-modern-Chromium-OS)
