@@ -27,7 +27,7 @@ _(Note: Unfortunately, teaching you how to use vi is beyond the scope of this ho
 
 Log out of the crosh shell with ctrl-d. Then type shell again (or press up arrow) and return to the crosh shell. Now, at this point, we will have to visit VT-2 and login as chronos. The aliases you created are now active, so from VT-2, type `ChromebrewInstall` and press Enter (note: you can use auto-complete after typing this first 3 or 4 letters).
 
-If you did not properly clear out /usr/local, Chromebrew will ask if you wish to do this: answer Yes by choosing the appropriate option (I think it's option 1). Wait for Chromebrew to install, then exit VT-2 with ctrl-d.
+If you did not properly clear out /usr/local, Chromebrew will ask if you wish to do this: answer Yes by choosing the appropriate option. Wait for Chromebrew to install, then exit VT-2 with ctrl-d.
 
 Now jump back to the crosh shell with ctrl-alt-f1. At the command line, install crew_sudo:
 
