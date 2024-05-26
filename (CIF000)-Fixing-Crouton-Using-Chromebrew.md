@@ -59,7 +59,7 @@ Note: it is **not** necessary to use sudo above, as the sudo command is built-in
 
 When the install completes, type in your username and password.
 
-(Note: when you begin, you will see a message, "This is an unsupported release..." yada yada yada. No problem, focal works great in my experience! However, if you're not feeling very brave, you can use xenial. It's out of date, but still works.)
+(Note: I recommend using focal instead of xenial. It works quite well in Crouton, and contains updated packages.)
 
 **Drum roll**: It's time for the big moment. In the crosh shell, type in
 
