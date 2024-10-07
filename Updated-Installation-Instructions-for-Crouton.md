@@ -1,4 +1,7 @@
 
+**Warning**: crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. Attempting to install crouton may be a waste of your time. You have been warned.
+
+***
 
 The sudo command can no longer be executed in the crosh shell. It is now necessary to install crouton in VT-2 (ctrl-alt-f2). Login as chronos and type the following commands after downloading crouton (you may wish to printout this page, as you cannot copy and paste to/from VT-2):
 
