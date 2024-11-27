@@ -3,6 +3,8 @@
 
 **Update**: Attempting to install crouton will corrupt your Chromebook, requiring a powerwash to fix it.
 
+**Update**: It may be possible to install crouton on ARM devices. Note that the position of the ~/Downloads folder has been changed to ~/MyFiles/Downloads, so that your chroot will no longer have an integrated downloads folder.
+
 ***
 
 The sudo command can no longer be executed in the crosh shell. It is now necessary to install crouton in VT-2 (ctrl-alt-f2). Login as chronos and type the following commands after downloading crouton (you may wish to printout this page, as you cannot copy and paste to/from VT-2):
