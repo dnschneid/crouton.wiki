@@ -1,7 +1,7 @@
 
 **Warning**: crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. Attempting to install crouton may be a waste of your time. You have been warned. For me, the latest release which still works is 126.0.6478.222.
 
-**Update**: Attempting to install crouton for current releases may corrupt your Chromebook, requiring a powerwash to fix it.
+**Update**: Attempting to install crouton for current releases may corrupt your Chromebook, requiring having to disable & re-enable Developer Mode to fix it.
 
 **Update**: It may be possible to install crouton on ARM devices. Note that the position of the ~/Downloads folder has been changed to ~/MyFiles/Downloads, so that your chroot will no longer have an integrated downloads folder. There may be other limitations as well. Good luck!
 
