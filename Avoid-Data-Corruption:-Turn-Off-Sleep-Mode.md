@@ -8,7 +8,7 @@ UPDATE - Since going back to storing my chroot on the built-in SSD, I've experie
 
 `sudo unmount-chroot xenial -y -f` or whatever your chroot name is.
 
-A possible cause of crashes is switching back and forth between your chroot and ChomeOS, especially when switching to your chroot while a screensaver is running, which can result in a black screen. To get back to ChromeOS, try these steps:
+A possible cause of crashes is switching back and forth between your chroot and ChromeOS, especially when switching to your chroot while a screensaver is running, which can result in a black screen. To get back to ChromeOS, try these steps:
 
 1. Press Shift-Ctrl-Alt-F1 (left arrow)
 2. Press Ctrl-Alt-F2 (right arrow)
@@ -22,7 +22,7 @@ Before creating or updating your chroot, go over the VT2 (Ctrl-Alt-F2), login in
 
 `sudo initctl stop powerd`
 
-and press Enter. This will absolutely prevent your Chromebook from going to sleep. In this case, you can still configure your Chromebook to "sleep when inactive" if you wish to conserve power. Note that after the above command, the brightness controls will no longer work. After your install or update is complete, type
+and press Enter. This will absolutely prevent your Chromebook from going to sleep. In this case, you can still configure your Chromebook to "sleep when inactive" if you wish to conserve power. Note that when the above command is executed, this means that the lock screen will be disabled and anyone will be able to have access to your Chromebook when the Chromebook lid is open. Also, the brightness controls will no longer work. After your install or update is complete, type:
 
 `sudo initctl start powerd`
 
