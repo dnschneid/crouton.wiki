@@ -7,7 +7,7 @@
 
 ***
 
-The sudo command can no longer be executed in the crosh shell. It is now necessary to install crouton in VT-2 (ctrl-alt-f2). Login as chronos and type the following commands after downloading crouton (you may wish to printout this page, as you cannot copy and paste to/from VT-2):
+**Note**: As of ChromeOS version 117, the sudo command can no longer be executed in the crosh shell. It is now necessary to install crouton in VT-2 (ctrl-alt-f2). Login as chronos and type the following commands after downloading crouton (you may wish to printout this page, as you cannot copy and paste to/from VT-2):
 
 1. Make crouton executable: `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
 2. Install some distro, for example: `sudo CROUTON_BRANCH=silence crouton -r focal -t xfce` (the silence branch must always be used, as we lost the ability to compile cras. Also, xenial no longer works correctly.)
