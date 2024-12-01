@@ -3,7 +3,7 @@
 
 **Update**: Attempting to install crouton for current releases may corrupt your Chromebook, requiring having to disable & re-enable Developer Mode to fix it.
 
-**Update**: It may be possible to install crouton. 
+**Update**: It may be possible to install crouton. I managed to install crouton on a Samsung Chromebook 4 (octopus board) with the R130 (stable) update.
 
 ***
 
