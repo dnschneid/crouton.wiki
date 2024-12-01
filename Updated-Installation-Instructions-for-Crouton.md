@@ -3,11 +3,12 @@
 
 **Update**: Attempting to install crouton for current releases may corrupt your Chromebook, requiring having to disable & re-enable Developer Mode to fix it.
 
-**Update**: It may be possible to install crouton on ARM devices. Note that the position of the ~/Downloads folder has been changed to ~/MyFiles/Downloads, so that your chroot will no longer have an integrated downloads folder. There may be other limitations as well. Good luck!
+**Update**: It may be possible to install crouton. 
 
 ***
 
 **Note**: As of ChromeOS version 117, the sudo command can no longer be executed in the crosh shell. It is now necessary to install crouton in VT-2 (ctrl-alt-f2). Login as chronos and type the following commands after downloading crouton (you may wish to printout this page, as you cannot copy and paste to/from VT-2):
+**Note**: Note that the position of the ~/Downloads folder has been changed to ~/MyFiles/Downloads, so that your chroot will no longer have an integrated downloads folder. There may be other limitations as well. Good luck!
 
 1. Make crouton executable: `sudo install -Dt /usr/local/bin -m 755 ~/Downloads/crouton`
 2. Install some distro, for example: `sudo CROUTON_BRANCH=silence crouton -r focal -t xfce` (the silence branch must always be used, as we lost the ability to compile cras. Also, xenial no longer works correctly.)
