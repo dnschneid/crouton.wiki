@@ -3,7 +3,9 @@
 
 **Update**: Attempting to install crouton for current releases may corrupt your Chromebook, requiring having to disable & re-enable Developer Mode to fix it.
 
-**Update**: It may be possible to install crouton. I managed to install crouton on a Samsung Chromebook 4 (octopus board) with the R130 (stable) update.
+**Update**: It may yet be possible to install crouton. I managed to install crouton on a Samsung Chromebook 4 (octopus board) with the R130 (stable) update.
+
+**Update**: I also have had success installing crouton, but only on an ARM processor, not AMD. My Chromebook is an Asus Chromebook CM14 (CM1402CM2A-DS44). The downloads folder is still missing, and a USB audio device must be installed if you wish to have sound in your chroot.
 
 ***
 
