@@ -1,5 +1,5 @@
 
-**Warning**: For AMD processors, crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. But several people have been able to install crouton if they own a Chromebook which uses an ARM processor.
+**Disclaimer**: For AMD processors, crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. But several people have been able to install crouton if they own a Chromebook which uses an ARM processor.
 
 ___
 
