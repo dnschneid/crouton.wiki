@@ -1,5 +1,5 @@
 
-**Disclaimer**: For AMD processors, crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. But several people have been able to install crouton if they own a Chromebook which uses an ARM processor.
+**Disclaimer**: For AMD processors, crouton appears to be broken for all current releases. At least, for me, crouton has been broken since 126.0.6478.252. But several people have been able to install crouton if they own a Chromebook which uses an ARM or Intel processor.
 
 ___
 
@@ -7,7 +7,7 @@ ___
 
 **Note**: Note that the position of the ~/Downloads folder has been changed to ~/MyFiles/Downloads, so that your chroot will no longer have an integrated downloads folder. There may be other limitations as well. Good luck!
 
-1. Make crouton executable: `sudo install -Dt /usr/local/bin -m 755 ~/MyFiles/Downloads/crouton`
+1. Make crouton executable: `sudo install -Dt /usr/local/bin -m 755 /path/to/crouton/executable # typically ~/MyFiles/Downloads/crouton`
 2. Install some distro, for example: `sudo CROUTON_BRANCH=silence crouton -r focal -t xfce` (the silence branch must always be used, as we lost the ability to compile cras. Also, xenial no longer works correctly.)
 3. Login to your chroot: `sudo enter-chroot`
 4. One-time install: `sudo apt install ssh`
