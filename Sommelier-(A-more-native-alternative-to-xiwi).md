@@ -23,7 +23,7 @@ export DISPLAY=:0
 Next, you'll need to build it. Thankfully, this is relatively simple. First, install the necessary dependencies.
 ```sh
 sudo apt update
-sudo apt install -y pkg-config git make xwayland libwayland-dev libgbm-dev gcc libx11-xcb-dev libsystemd-dev libxcb-composite0-dev libxkbcommon-dev libxrender-dev libxtst-dev libpixman-1-dev
+sudo apt install -y pkg-config git make xwayland libwayland-dev libgbm-dev gcc libx11-xcb-dev libsystemd-dev libxcb-composite0-dev libxkbcommon-dev libxrender-dev libxtst-dev libpixman-1-dev libegl1
 ```
 Then actually build it!  Whilst in sommelier's directory:
 ```sh
@@ -45,7 +45,7 @@ sudo chown root:root /tmp/.X11-unix
 ### Running sommelier
 For simple forwarding (no hardware acceleration), simply execute this command in sommelier's directory:
 ```sh
-./sommelier -X --x-display=:0 --no-exit-with-child /bin/sh -c "./sommelierrc"
+./sommelier -X --x-display=:0 --no-exit-with-child --xwayland-path=/usr/bin/Xwayland /bin/sh -c "./sommelierrc"
 ```
 
 
@@ -57,22 +57,22 @@ alias sommelier='~/Downloads/sommelier/sommelier -X --x-display=:0 --no-exit-wit
 ### Once again, with hardware acceleration
 Run this monster of a command for forwarding with hardware acceleration:
 ```sh
-./sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland /bin/sh -c "./sommelierrc"
+./sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2  --xwayland-path=/usr/bin/Xwayland /bin/sh -c "./sommelierrc"
 ```
 To run sommelier without sommelierrc:
 ```sh
-sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland </path/to/binary>
+sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2  --xwayland-path=/usr/bin/Xwayland </path/to/binary>
 ```
 It's recommended you put an alias in your `~/.bashrc` for quick execution:
 ```sh
-alias sommelier="sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2 --xwayland-gl-driver-path=/usr/lib64/dri --xwayland-path=/usr/bin/Xwayland"
+alias sommelier="sommelier -X --x-display=:0 --glamor --drm-device=/dev/dri/renderD128 --virtwl-device=/dev/null --shm-driver=noop --data-driver=noop --display=wayland-0 --peer-cmd-prefix=/lib64/ld-linux-x86-64.so.2  --xwayland-path=/usr/bin/Xwayland"
 ```
 Voilà! With that in your `~/.bashrc`, you can now do `sommelier <program>` and it will forward to ChromeOS with hardware acceleration.
 
 ## Some scripts
 
 You can install the following script in `/usr/local/bin/runsommelier` *inside* the chroot to start `sommelier` and an application under it. Further applications can be started the same way with `runsommelier name_of_application`.
-```
+```bash
 #!/bin/bash
 # Copyright (c) 2016 The crouton Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
@@ -109,7 +109,7 @@ if [ "$1" ]; then
 fi
 ```
 Next, you can install the following script in `/usr/local/bin/startsommelier` under ChromeOS to replace `startxiwi` with `startsommelier`. So `startsommelier -b lxterminal` will pop-up a terminal.
-```
+```bash
 #!/bin/sh -e
 # Copyright (c) 2016 The crouton Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
