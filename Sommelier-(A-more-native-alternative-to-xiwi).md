@@ -1,6 +1,16 @@
 # Basic Concepts
 `sommelier` works by redirecting X11 and Wayland programs to the built-in ChromeOS wayland server. It even supports hardware acceleration on platforms with "xorg" target support! It was designed for the crostini VM, however early versions of it can be used within crouton with relative ease.
 # Set up
+### Symlink `~/MyFiles/Downloads` to `~/Downloads`
+Symlinking `~/MyFiles/Downloads` to `~/Downloads` is required so Crouton can mount the Downloads directory. In a shell (outside chroot) run:
+```bash
+ln -s ~/MyFiles/Downloads
+```
+Once that is finished, you will need to mount `/home/chronos/user` with the `symfollow` flag so the symlink works, Run:
+```bash
+sudo mount -o remount,symfollow /home/chronos/user
+```
+Please note that you will need to do this every reboot.
 ### Download
 The first step in setting up sommelier is to download it. The version that works the best with crouton currently is the commit [1382ce084cc40790340d672e8b62ec47733cb860](https://chromium.googlesource.com/chromiumos/containers/sommelier/+/1382ce084cc40790340d672e8b62ec47733cb860). You can easily download it as a .tar.gz file [here](https://chromium.googlesource.com/chromiumos/containers/sommelier/+archive/1382ce084cc40790340d672e8b62ec47733cb860.tar.gz).
 Then (within your crouton chroot) extract it with:
