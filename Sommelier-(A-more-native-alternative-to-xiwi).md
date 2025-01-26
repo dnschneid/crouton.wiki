@@ -4,9 +4,9 @@
 ### Symlink `~/MyFiles/Downloads` to `~/Downloads`
 Symlinking `~/MyFiles/Downloads` to `~/Downloads` is required so Crouton can mount the Downloads directory. In a shell (outside chroot) run:
 ```bash
-ln -s ~/MyFiles/Downloads
+ln -s ~/MyFiles/Downloads ~/Downloads
 ```
-Once that is finished, you will need to mount `/home/chronos/user` with the `symfollow` flag so the symlink works, Run:
+Once that is finished, you will need to mount `/home/chronos/user` with the `symfollow` flag (if it isn't) so the symlink works, Run:
 ```bash
 sudo mount -o remount,symfollow /home/chronos/user
 ```
