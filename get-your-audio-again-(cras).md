@@ -16,7 +16,7 @@ cd master/cras
 ```
 ### 3. Build CRAS
 yay
-### 3.5 Patch CRAS to work
+#### 3.5 Patch CRAS to work
 blue cheese
-### 3.9 Actually build it
+#### 3.9 Actually build it
 ***wip*** you
