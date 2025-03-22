@@ -25,3 +25,5 @@ You can now run `./configure`
 Just run `make -j4`. Afterwards run `sudo make install -j4`
 ### 4. Installed!
 Congrats! Now when using a X session, run the command `cras` (with `sudo`, as for some reason it only works with root)!
+### 5. Fixes for bugs
+- Failed to import [insert sound card] - womp womp
