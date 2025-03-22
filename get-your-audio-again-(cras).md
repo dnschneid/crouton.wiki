@@ -20,3 +20,4 @@ yay
 blue cheese
 #### 3.9 Actually build it
 ***wip*** you
+I have nothing better to do besides stare at apt installing xfce
